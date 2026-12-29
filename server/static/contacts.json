@@ -1,0 +1,3095 @@
+{
+ "afghanistan": [
+  "Afghanistan",
+  [
+   [
+    "Police",
+    "119"
+   ]
+  ]
+ ],
+ "albania": [
+  "Albania",
+  [
+   [
+    "Ambulance",
+    "127"
+   ],
+   [
+    "Fire",
+    "128"
+   ],
+   [
+    "Police",
+    "112"
+   ]
+  ]
+ ],
+ "algeria": [
+  "Algeria",
+  [
+   [
+    "Ambulance",
+    "1021"
+   ],
+   [
+    "Fire",
+    "14"
+   ],
+   [
+    "Police",
+    "17"
+   ],
+   [
+    "Police",
+    "1548"
+   ]
+  ]
+ ],
+ "andorra": [
+  "Andorra",
+  [
+   [
+    "Ambulance",
+    "116"
+   ],
+   [
+    "Fire",
+    "118"
+   ],
+   [
+    "Police",
+    "110"
+   ],
+   [
+    "Mountain rescue",
+    "112"
+   ]
+  ]
+ ],
+ "angola": [
+  "Angola",
+  [
+   [
+    "Ambulance",
+    "112"
+   ],
+   [
+    "Fire",
+    "118"
+   ],
+   [
+    "Police",
+    "110"
+   ]
+  ]
+ ],
+ "anguilla": [
+  "Anguilla (British Overseas Territory)",
+  [
+   [
+    "Ambulance, fire and rescue, police",
+    "911"
+   ]
+  ]
+ ],
+ "antigua-and-barbuda": [
+  "Antigua and Barbuda",
+  [
+   [
+    "Ambulance, fire, police",
+    "999"
+   ],
+   [
+    "Ambulance, fire, police",
+    "911"
+   ]
+  ]
+ ],
+ "argentina": [
+  "Argentina",
+  [
+   [
+    "Ambulance",
+    "107"
+   ],
+   [
+    "Fire",
+    "100"
+   ],
+   [
+    "Police",
+    "911"
+   ],
+   [
+    "Police",
+    "101"
+   ]
+  ]
+ ],
+ "armenia": [
+  "Armenia",
+  [
+   [
+    "Emergency",
+    "911"
+   ]
+  ]
+ ],
+ "aruba": [
+  "Aruba",
+  [
+   [
+    "Ambulance and fire",
+    "911"
+   ],
+   [
+    "Police",
+    "100"
+   ],
+   [
+    "Coastguard",
+    "913"
+   ]
+  ]
+ ],
+ "australia": [
+  "Australia",
+  [
+   [
+    "Ambulance, fire, police",
+    "000"
+   ]
+  ]
+ ],
+ "austria": [
+  "Austria",
+  [
+   [
+    "Ambulance or rescue",
+    "144"
+   ],
+   [
+    "Fire",
+    "122"
+   ],
+   [
+    "Police",
+    "133"
+   ],
+   [
+    "European emergency number",
+    "112"
+   ]
+  ]
+ ],
+ "azerbaijan": [
+  "Azerbaijan",
+  [
+   [
+    "Ambulance",
+    "103"
+   ],
+   [
+    "Fire",
+    "101"
+   ],
+   [
+    "Police",
+    "102"
+   ]
+  ]
+ ],
+ "bahrain": [
+  "Bahrain",
+  [
+   [
+    "Ambulance, fire, police",
+    "999"
+   ]
+  ]
+ ],
+ "bangladesh": [
+  "Bangladesh",
+  [
+   [
+    "Ambulance, fire, police",
+    "999"
+   ]
+  ]
+ ],
+ "barbados": [
+  "Barbados",
+  [
+   [
+    "Ambulance",
+    "511"
+   ],
+   [
+    "Fire",
+    "311"
+   ],
+   [
+    "Police",
+    "211"
+   ]
+  ]
+ ],
+ "belarus": [
+  "Belarus",
+  [
+   [
+    "Ambulance",
+    "103"
+   ],
+   [
+    "Fire",
+    "101"
+   ],
+   [
+    "Police",
+    "102"
+   ]
+  ]
+ ],
+ "belgium": [
+  "Belgium",
+  [
+   [
+    "Ambulance, fire, police",
+    "112"
+   ]
+  ]
+ ],
+ "belize": [
+  "Belize",
+  [
+   [
+    "Ambulance, fire, police",
+    "911"
+   ],
+   [
+    "Ambulance, fire, police",
+    "90"
+   ]
+  ]
+ ],
+ "benin": [
+  "Benin",
+  [
+   [
+    "Fire and ambulance",
+    "118"
+   ],
+   [
+    "Police",
+    "117"
+   ]
+  ]
+ ],
+ "bermuda": [
+  "Bermuda (British Overseas Territory)",
+  [
+   [
+    "Ambulance, fire, police, maritime rescue",
+    "911"
+   ]
+  ]
+ ],
+ "bhutan": [
+  "Bhutan",
+  [
+   [
+    "Ambulance",
+    "112"
+   ],
+   [
+    "Fire",
+    "110"
+   ],
+   [
+    "Police",
+    "113"
+   ]
+  ]
+ ],
+ "bolivia": [
+  "Bolivia",
+  [
+   [
+    "Ambulance",
+    "118"
+   ],
+   [
+    "Police",
+    "110"
+   ],
+   [
+    "Fire",
+    "119"
+   ]
+  ]
+ ],
+ "bonaire-sint-eustatius-saba": [
+  "Bonaire, Sint Eustatius and Saba",
+  [
+   [
+    "Ambulance",
+    "911"
+   ],
+   [
+    "Ambulance",
+    "913"
+   ],
+   [
+    "Fire",
+    "911"
+   ],
+   [
+    "Fire",
+    "912"
+   ],
+   [
+    "Police",
+    "911"
+   ],
+   [
+    "Coastguard",
+    "913"
+   ]
+  ]
+ ],
+ "bosnia-and-herzegovina": [
+  "Bosnia and Herzegovina",
+  [
+   [
+    "Ambulance",
+    "124"
+   ],
+   [
+    "Fire",
+    "123"
+   ],
+   [
+    "Police",
+    "122"
+   ]
+  ]
+ ],
+ "botswana": [
+  "Botswana",
+  [
+   [
+    "Ambulance",
+    "997"
+   ],
+   [
+    "Fire",
+    "998"
+   ],
+   [
+    "Police",
+    "999"
+   ]
+  ]
+ ],
+ "brazil": [
+  "Brazil",
+  [
+   [
+    "Ambulance",
+    "192"
+   ],
+   [
+    "Fire",
+    "193"
+   ],
+   [
+    "Police",
+    "190"
+   ],
+   [
+    "Police",
+    "911"
+   ]
+  ]
+ ],
+ "british-virgin-islands": [
+  "British Virgin Islands (British Overseas Territory)",
+  [
+   [
+    "Ambulance, fire and police",
+    "911"
+   ]
+  ]
+ ],
+ "brunei": [
+  "Brunei",
+  [
+   [
+    "Ambulance",
+    "991"
+   ],
+   [
+    "Fire",
+    "995"
+   ],
+   [
+    "Police",
+    "993"
+   ],
+   [
+    "Search and rescue",
+    "998"
+   ]
+  ]
+ ],
+ "bulgaria": [
+  "Bulgaria",
+  [
+   [
+    "Ambulance, fire, police",
+    "112"
+   ]
+  ]
+ ],
+ "burkina-faso": [
+  "Burkina Faso",
+  [
+   [
+    "Ambulance",
+    "18"
+   ],
+   [
+    "Fire",
+    "18"
+   ],
+   [
+    "Police",
+    "17"
+   ]
+  ]
+ ],
+ "burundi": [
+  "Burundi",
+  [
+   [
+    "Ambulance, fire, police",
+    "112"
+   ]
+  ]
+ ],
+ "cambodia": [
+  "Cambodia",
+  [
+   [
+    "Police",
+    "117"
+   ],
+   [
+    "Fire",
+    "118"
+   ],
+   [
+    "Ambulance",
+    "119"
+   ]
+  ]
+ ],
+ "cameroon": [
+  "Cameroon",
+  [
+   [
+    "Ambulance",
+    "112"
+   ],
+   [
+    "Fire",
+    "119"
+   ],
+   [
+    "Police",
+    "117"
+   ]
+  ]
+ ],
+ "canada": [
+  "Canada",
+  [
+   [
+    "Ambulance, fire, police",
+    "911"
+   ]
+  ]
+ ],
+ "cape-verde": [
+  "Cape Verde",
+  [
+   [
+    "Ambulance",
+    "130"
+   ],
+   [
+    "Fire",
+    "131"
+   ],
+   [
+    "Police",
+    "132"
+   ]
+  ]
+ ],
+ "cayman-islands": [
+  "Cayman Islands (British Overseas Territory)",
+  [
+   [
+    "Ambulance, fire, police, police marine unit",
+    "911"
+   ]
+  ]
+ ],
+ "central-african-republic": [
+  "Central African Republic",
+  [
+   [
+    "Ambulance, fire, police",
+    "117"
+   ],
+   [
+    "Ambulance",
+    "610600"
+   ],
+   [
+    "Fire",
+    "118"
+   ]
+  ]
+ ],
+ "chad": [
+  "Chad",
+  [
+   [
+    "Ambulance and fire",
+    "112"
+   ],
+   [
+    "Ambulance and fire",
+    "18"
+   ],
+   [
+    "Police",
+    "2020"
+   ],
+   [
+    "Police",
+    "117"
+   ]
+  ]
+ ],
+ "chile": [
+  "Chile",
+  [
+   [
+    "Ambulance",
+    "131"
+   ],
+   [
+    "Fire",
+    "132"
+   ],
+   [
+    "Police",
+    "133"
+   ]
+  ]
+ ],
+ "china": [
+  "China",
+  [
+   [
+    "Ambulance",
+    "120"
+   ],
+   [
+    "Fire",
+    "119"
+   ],
+   [
+    "Police",
+    "110"
+   ],
+   [
+    "Traffic Police",
+    "122"
+   ],
+   [
+    "Maritime Search and Rescue Centre",
+    "12395"
+   ]
+  ]
+ ],
+ "colombia": [
+  "Colombia",
+  [
+   [
+    "Ambulance",
+    "123"
+   ],
+   [
+    "Fire",
+    "119"
+   ],
+   [
+    "Police",
+    "123"
+   ]
+  ]
+ ],
+ "comoros": [
+  "Comoros",
+  [
+   [
+    "Fire",
+    "113"
+   ],
+   [
+    "Fire",
+    "114"
+   ],
+   [
+    "Police",
+    "117"
+   ]
+  ]
+ ],
+ "cook-islands-tokelau-and-niue": [
+  "Cook Islands, Tokelau and Niue",
+  [
+   [
+    "Ambulance, fire, police",
+    "999"
+   ]
+  ]
+ ],
+ "costa-rica": [
+  "Costa Rica",
+  [
+   [
+    "Ambulance, fire, police",
+    "911"
+   ]
+  ]
+ ],
+ "cote-d-ivoire": [
+  "C\u00f4te d'Ivoire",
+  [
+   [
+    "Ambulance",
+    "185"
+   ],
+   [
+    "Fire",
+    "180"
+   ],
+   [
+    "Police",
+    "110"
+   ],
+   [
+    "Police",
+    "111"
+   ],
+   [
+    "Police",
+    "170"
+   ]
+  ]
+ ],
+ "croatia": [
+  "Croatia",
+  [
+   [
+    "Ambulance, fire, police",
+    "112"
+   ]
+  ]
+ ],
+ "cuba": [
+  "Cuba",
+  [
+   [
+    "Ambulance",
+    "104"
+   ],
+   [
+    "Fire",
+    "105"
+   ],
+   [
+    "Police",
+    "106"
+   ]
+  ]
+ ],
+ "curacao": [
+  "Cura\u00e7ao",
+  [
+   [
+    "Ambulance",
+    "912"
+   ],
+   [
+    "Fire",
+    "911"
+   ],
+   [
+    "Police",
+    "911"
+   ],
+   [
+    "Coastguard",
+    "913"
+   ]
+  ]
+ ],
+ "cyprus": [
+  "Cyprus",
+  [
+   [
+    "Ambulance, fire, police",
+    "112"
+   ]
+  ]
+ ],
+ "czechia": [
+  "Czechia",
+  [
+   [
+    "Ambulance, fire, police",
+    "112"
+   ]
+  ]
+ ],
+ "denmark": [
+  "Denmark",
+  [
+   [
+    "Ambulance, fire, police",
+    "112"
+   ]
+  ]
+ ],
+ "djibouti": [
+  "Djibouti",
+  [
+   [
+    "Ambulance",
+    "21350962"
+   ],
+   [
+    "Ambulance",
+    "21352712"
+   ],
+   [
+    "Fire",
+    "18"
+   ],
+   [
+    "Police",
+    "17"
+   ]
+  ]
+ ],
+ "dominica": [
+  "Dominica",
+  [
+   [
+    "Ambulance, fire, police",
+    "999"
+   ]
+  ]
+ ],
+ "dominican-republic": [
+  "Dominican Republic",
+  [
+   [
+    "Ambulance, fire, police",
+    "911"
+   ]
+  ]
+ ],
+ "ecuador": [
+  "Ecuador",
+  [
+   [
+    "Ambulance, fire, police",
+    "911"
+   ]
+  ]
+ ],
+ "egypt": [
+  "Egypt",
+  [
+   [
+    "Ambulance",
+    "123"
+   ],
+   [
+    "Fire",
+    "180"
+   ],
+   [
+    "Police",
+    "122"
+   ],
+   [
+    "Tourist police",
+    "126"
+   ]
+  ]
+ ],
+ "el-salvador": [
+  "El Salvador",
+  [
+   [
+    "Ambulance, fire, police",
+    "911"
+   ]
+  ]
+ ],
+ "equatorial-guinea": [
+  "Equatorial Guinea",
+  [
+   [
+    "Ambulance",
+    "3101"
+   ],
+   [
+    "Police",
+    "666404040"
+   ],
+   [
+    "Police",
+    "666303030"
+   ]
+  ]
+ ],
+ "eritrea": [
+  "Eritrea",
+  [
+   [
+    "Ambulance",
+    "122244"
+   ],
+   [
+    "Fire",
+    "116"
+   ],
+   [
+    "Police",
+    "113"
+   ]
+  ]
+ ],
+ "estonia": [
+  "Estonia",
+  [
+   [
+    "Ambulance, fire, police",
+    "112"
+   ]
+  ]
+ ],
+ "eswatini": [
+  "Eswatini",
+  [
+   [
+    "Ambulance",
+    "977"
+   ],
+   [
+    "Fire",
+    "933"
+   ],
+   [
+    "Police",
+    "999"
+   ]
+  ]
+ ],
+ "ethiopia": [
+  "Ethiopia",
+  [
+   [
+    "Police and emergency",
+    "911"
+   ],
+   [
+    "Ambulance (Addis Ababa)",
+    "907"
+   ]
+  ]
+ ],
+ "falkland-islands": [
+  "Falkland Islands (British Overseas Territory)",
+  [
+   [
+    "Ambulance, fire, police",
+    "999"
+   ]
+  ]
+ ],
+ "federated-states-of-micronesia": [
+  "Federated States of Micronesia",
+  [
+   [
+    "Ambulance, fire, police",
+    "911"
+   ]
+  ]
+ ],
+ "fiji": [
+  "Fiji",
+  [
+   [
+    "Ambulance, fire, police",
+    "911"
+   ],
+   [
+    "Fire",
+    "910"
+   ]
+  ]
+ ],
+ "france": [
+  "France",
+  [
+   [
+    "Emergency",
+    "112"
+   ],
+   [
+    "Ambulance",
+    "15"
+   ],
+   [
+    "Fire",
+    "18"
+   ],
+   [
+    "Police",
+    "17"
+   ]
+  ]
+ ],
+ "french-guiana": [
+  "French Guiana",
+  [
+   [
+    "Emergency switchboard",
+    "112"
+   ],
+   [
+    "Ambulance",
+    "15"
+   ],
+   [
+    "Fire",
+    "18"
+   ],
+   [
+    "Police",
+    "17"
+   ]
+  ]
+ ],
+ "french-polynesia": [
+  "French Polynesia",
+  [
+   [
+    "Ambulance",
+    "15"
+   ],
+   [
+    "Fire",
+    "18"
+   ],
+   [
+    "Police",
+    "17"
+   ]
+  ]
+ ],
+ "gabon": [
+  "Gabon",
+  [
+   [
+    "Fire",
+    "177"
+   ],
+   [
+    "Police",
+    "177"
+   ]
+  ]
+ ],
+ "georgia": [
+  "Georgia",
+  [
+   [
+    "Ambulance, fire, police",
+    "112"
+   ]
+  ]
+ ],
+ "germany": [
+  "Germany",
+  [
+   [
+    "Ambulance",
+    "112"
+   ],
+   [
+    "Fire",
+    "112"
+   ],
+   [
+    "Police",
+    "110"
+   ]
+  ]
+ ],
+ "gibraltar": [
+  "Gibraltar (British Overseas Territory)",
+  [
+   [
+    "Ambulance, fire, police",
+    "999"
+   ]
+  ]
+ ],
+ "greece": [
+  "Greece",
+  [
+   [
+    "Ambulance, fire, police",
+    "112"
+   ]
+  ]
+ ],
+ "guadeloupe": [
+  "Guadeloupe",
+  [
+   [
+    "Ambulance, fire, police",
+    "112"
+   ],
+   [
+    "Ambulance",
+    "15"
+   ],
+   [
+    "Fire",
+    "18"
+   ],
+   [
+    "Police",
+    "17"
+   ],
+   [
+    "Distress at sea",
+    "196"
+   ]
+  ]
+ ],
+ "guatemala": [
+  "Guatemala",
+  [
+   [
+    "Fire and Ambulance",
+    "122"
+   ],
+   [
+    "Fire and Ambulance",
+    "123"
+   ],
+   [
+    "Police",
+    "110"
+   ]
+  ]
+ ],
+ "guinea-bissau": [
+  "Guinea-Bissau",
+  [
+   [
+    "Ambulance",
+    "1313"
+   ],
+   [
+    "Fire",
+    "1313"
+   ],
+   [
+    "Police",
+    "117"
+   ]
+  ]
+ ],
+ "guyana": [
+  "Guyana",
+  [
+   [
+    "Ambulance",
+    "913"
+   ],
+   [
+    "Fire",
+    "912"
+   ],
+   [
+    "Police",
+    "911"
+   ]
+  ]
+ ],
+ "haiti": [
+  "Haiti",
+  [
+   [
+    "Ambulance",
+    "116"
+   ],
+   [
+    "Fire",
+    "115"
+   ],
+   [
+    "Police",
+    "122"
+   ]
+  ]
+ ],
+ "honduras": [
+  "Honduras",
+  [
+   [
+    "Ambulance, fire, police",
+    "911"
+   ]
+  ]
+ ],
+ "hong-kong": [
+  "Hong Kong (SAR of China)",
+  [
+   [
+    "Ambulance, fire, police",
+    "999"
+   ]
+  ]
+ ],
+ "hungary": [
+  "Hungary",
+  [
+   [
+    "Ambulance, fire, police",
+    "112"
+   ]
+  ]
+ ],
+ "iceland": [
+  "Iceland",
+  [
+   [
+    "Ambulance, fire, police",
+    "112"
+   ]
+  ]
+ ],
+ "india": [
+  "India",
+  [
+   [
+    "Ambulance, fire, police",
+    "112"
+   ],
+   [
+    "Police",
+    "100"
+   ],
+   [
+    "Ambulance \u00b7 Kerala",
+    "108"
+   ],
+   [
+    "District emergency \u00b7 Kerala",
+    "1077"
+   ],
+   [
+    "State emergency \u00b7 Kerala",
+    "1070"
+   ]
+  ]
+ ],
+ "indonesia": [
+  "Indonesia",
+  [
+   [
+    "Ambulance",
+    "118"
+   ],
+   [
+    "Fire",
+    "112"
+   ],
+   [
+    "Police",
+    "110"
+   ]
+  ]
+ ],
+ "iran": [
+  "Iran",
+  [
+   [
+    "Ambulance",
+    "115"
+   ],
+   [
+    "Fire",
+    "125"
+   ],
+   [
+    "Police",
+    "110"
+   ]
+  ]
+ ],
+ "ireland": [
+  "Ireland",
+  [
+   [
+    "Ambulance, fire, police",
+    "112"
+   ],
+   [
+    "Ambulance, fire, police",
+    "999"
+   ]
+  ]
+ ],
+ "israel": [
+  "Israel",
+  [
+   [
+    "Ambulance",
+    "101"
+   ],
+   [
+    "Fire",
+    "102"
+   ],
+   [
+    "Police",
+    "100"
+   ]
+  ]
+ ],
+ "italy": [
+  "Italy",
+  [
+   [
+    "Ambulance",
+    "118"
+   ],
+   [
+    "Fire",
+    "115"
+   ],
+   [
+    "Police",
+    "112"
+   ]
+  ]
+ ],
+ "jamaica": [
+  "Jamaica",
+  [
+   [
+    "Ambulance",
+    "110"
+   ],
+   [
+    "Fire",
+    "110"
+   ],
+   [
+    "Police",
+    "119"
+   ]
+  ]
+ ],
+ "japan": [
+  "Japan",
+  [
+   [
+    "Ambulance",
+    "119"
+   ],
+   [
+    "Fire",
+    "119"
+   ],
+   [
+    "Police",
+    "110"
+   ]
+  ]
+ ],
+ "jordan": [
+  "Jordan",
+  [
+   [
+    "Ambulance, fire, police",
+    "911"
+   ]
+  ]
+ ],
+ "kazakhstan": [
+  "Kazakhstan",
+  [
+   [
+    "Ambulance",
+    "103"
+   ],
+   [
+    "Fire",
+    "101"
+   ],
+   [
+    "Police",
+    "102"
+   ],
+   [
+    "Emergency and rescue service",
+    "112"
+   ]
+  ]
+ ],
+ "kenya": [
+  "Kenya",
+  [
+   [
+    "Ambulance, fire, police",
+    "999"
+   ]
+  ]
+ ],
+ "kiribati": [
+  "Kiribati",
+  [
+   [
+    "Ambulance",
+    "994"
+   ],
+   [
+    "Fire",
+    "993"
+   ],
+   [
+    "Police",
+    "992"
+   ]
+  ]
+ ],
+ "kosovo": [
+  "Kosovo",
+  [
+   [
+    "All emergencies",
+    "112"
+   ]
+  ]
+ ],
+ "kuwait": [
+  "Kuwait",
+  [
+   [
+    "Ambulance, fire, police",
+    "112"
+   ]
+  ]
+ ],
+ "kyrgyzstan": [
+  "Kyrgyzstan",
+  [
+   [
+    "Ambulance",
+    "103"
+   ],
+   [
+    "Fire",
+    "101"
+   ],
+   [
+    "Police",
+    "102"
+   ],
+   [
+    "Rescue and emergency",
+    "112"
+   ]
+  ]
+ ],
+ "laos": [
+  "Laos",
+  [
+   [
+    "Fire",
+    "1190"
+   ],
+   [
+    "Police",
+    "1191"
+   ],
+   [
+    "Tourist police in Vientiane",
+    "021251128"
+   ],
+   [
+    "Ambulance",
+    "1195"
+   ],
+   [
+    "Ambulance",
+    "0305257239"
+   ]
+  ]
+ ],
+ "latvia": [
+  "Latvia",
+  [
+   [
+    "Ambulance",
+    "113"
+   ],
+   [
+    "Fire",
+    "112"
+   ],
+   [
+    "Police",
+    "110"
+   ]
+  ]
+ ],
+ "lebanon": [
+  "Lebanon",
+  [
+   [
+    "Ambulance",
+    "140"
+   ],
+   [
+    "Fire",
+    "175"
+   ],
+   [
+    "Police",
+    "112"
+   ]
+  ]
+ ],
+ "lesotho": [
+  "Lesotho",
+  [
+   [
+    "Ambulance, fire, police",
+    "112"
+   ]
+  ]
+ ],
+ "liberia": [
+  "Liberia",
+  [
+   [
+    "Police",
+    "+231770800911"
+   ]
+  ]
+ ],
+ "libya": [
+  "Libya",
+  [
+   [
+    "Ambulance, fire, police",
+    "1415"
+   ]
+  ]
+ ],
+ "liechtenstein": [
+  "Liechtenstein",
+  [
+   [
+    "Fire",
+    "118"
+   ],
+   [
+    "Police",
+    "117"
+   ],
+   [
+    "Ambulance",
+    "144"
+   ]
+  ]
+ ],
+ "lithuania": [
+  "Lithuania",
+  [
+   [
+    "Ambulance, fire, police",
+    "112"
+   ]
+  ]
+ ],
+ "luxembourg": [
+  "Luxembourg",
+  [
+   [
+    "Ambulance",
+    "112"
+   ],
+   [
+    "Fire",
+    "112"
+   ],
+   [
+    "Police",
+    "113"
+   ]
+  ]
+ ],
+ "macao": [
+  "Macao (SAR of China)",
+  [
+   [
+    "Ambulance, fire, police",
+    "999"
+   ]
+  ]
+ ],
+ "malawi": [
+  "Malawi",
+  [
+   [
+    "Ambulance",
+    "998"
+   ],
+   [
+    "Fire",
+    "999"
+   ],
+   [
+    "Police",
+    "990"
+   ],
+   [
+    "Police",
+    "997"
+   ]
+  ]
+ ],
+ "maldives": [
+  "Maldives",
+  [
+   [
+    "Ambulance",
+    "102"
+   ],
+   [
+    "Fire",
+    "118"
+   ],
+   [
+    "Police",
+    "119"
+   ]
+  ]
+ ],
+ "mali": [
+  "Mali",
+  [
+   [
+    "Police",
+    "17"
+   ],
+   [
+    "Ambulance",
+    "15"
+   ],
+   [
+    "Fire",
+    "18"
+   ]
+  ]
+ ],
+ "malta": [
+  "Malta",
+  [
+   [
+    "Ambulance, fire, police",
+    "112"
+   ]
+  ]
+ ],
+ "marshall-islands": [
+  "Marshall Islands",
+  [
+   [
+    "Ambulance",
+    "6254142"
+   ],
+   [
+    "Police",
+    "6258666"
+   ]
+  ]
+ ],
+ "martinique": [
+  "Martinique",
+  [
+   [
+    "Ambulance, fire, police",
+    "112"
+   ],
+   [
+    "Ambulance",
+    "15"
+   ],
+   [
+    "Fire",
+    "18"
+   ],
+   [
+    "Police",
+    "17"
+   ]
+  ]
+ ],
+ "mauritania": [
+  "Mauritania",
+  [
+   [
+    "Ambulance",
+    "101"
+   ],
+   [
+    "Fire",
+    "118"
+   ],
+   [
+    "Police",
+    "117"
+   ]
+  ]
+ ],
+ "mauritius": [
+  "Mauritius",
+  [
+   [
+    "Ambulance",
+    "999"
+   ],
+   [
+    "Ambulance",
+    "114"
+   ],
+   [
+    "Fire",
+    "999"
+   ],
+   [
+    "Fire",
+    "115"
+   ],
+   [
+    "Police",
+    "999"
+   ],
+   [
+    "Police",
+    "112"
+   ]
+  ]
+ ],
+ "mayotte": [
+  "Mayotte",
+  [
+   [
+    "Ambulance, fire, police",
+    "112"
+   ],
+   [
+    "Ambulance",
+    "15"
+   ],
+   [
+    "Fire",
+    "18"
+   ],
+   [
+    "Police",
+    "17"
+   ]
+  ]
+ ],
+ "mexico": [
+  "Mexico",
+  [
+   [
+    "Ambulance, fire, police",
+    "911"
+   ]
+  ]
+ ],
+ "moldova": [
+  "Moldova",
+  [
+   [
+    "Ambulance, fire, police",
+    "112"
+   ]
+  ]
+ ],
+ "mongolia": [
+  "Mongolia",
+  [
+   [
+    "Ambulance",
+    "103"
+   ],
+   [
+    "Fire",
+    "101"
+   ],
+   [
+    "Police",
+    "102"
+   ]
+  ]
+ ],
+ "montenegro": [
+  "Montenegro",
+  [
+   [
+    "Emergency",
+    "112"
+   ]
+  ]
+ ],
+ "montserrat": [
+  "Montserrat",
+  [
+   [
+    "Ambulance, fire, police",
+    "911"
+   ],
+   [
+    "Ambulance, fire, police",
+    "999"
+   ]
+  ]
+ ],
+ "morocco": [
+  "Morocco",
+  [
+   [
+    "Ambulance",
+    "150"
+   ],
+   [
+    "Fire",
+    "150"
+   ],
+   [
+    "Police",
+    "190"
+   ]
+  ]
+ ],
+ "mozambique": [
+  "Mozambique",
+  [
+   [
+    "Emergency",
+    "112"
+   ]
+  ]
+ ],
+ "myanmar": [
+  "Myanmar",
+  [
+   [
+    "Ambulance",
+    "192"
+   ],
+   [
+    "Fire",
+    "191"
+   ],
+   [
+    "Police",
+    "199"
+   ]
+  ]
+ ],
+ "namibia": [
+  "Namibia",
+  [
+   [
+    "Ambulance, fire, police",
+    "10111"
+   ],
+   [
+    "Ambulance, fire, police",
+    "999"
+   ],
+   [
+    "Ambulance, fire, police",
+    "112"
+   ]
+  ]
+ ],
+ "naoero": [
+  "Naoero ",
+  [
+   [
+    "Ambulance",
+    "111"
+   ],
+   [
+    "Fire",
+    "112"
+   ],
+   [
+    "Police",
+    "110"
+   ]
+  ]
+ ],
+ "nepal": [
+  "Nepal",
+  [
+   [
+    "Police",
+    "100"
+   ],
+   [
+    "Fire",
+    "101"
+   ],
+   [
+    "Ambulance",
+    "102"
+   ]
+  ]
+ ],
+ "netherlands": [
+  "Netherlands",
+  [
+   [
+    "Ambulance, fire, police",
+    "112"
+   ]
+  ]
+ ],
+ "new-caledonia": [
+  "New Caledonia",
+  [
+   [
+    "Ambulance",
+    "15"
+   ],
+   [
+    "Fire",
+    "18"
+   ],
+   [
+    "Police",
+    "17"
+   ]
+  ]
+ ],
+ "new-zealand": [
+  "New Zealand",
+  [
+   [
+    "Ambulance, fire, police",
+    "111"
+   ]
+  ]
+ ],
+ "nicaragua": [
+  "Nicaragua",
+  [
+   [
+    "Ambulance, fire, police",
+    "911"
+   ]
+  ]
+ ],
+ "niger": [
+  "Niger",
+  [
+   [
+    "Ambulance",
+    "15"
+   ],
+   [
+    "Fire",
+    "18"
+   ],
+   [
+    "Police",
+    "17"
+   ]
+  ]
+ ],
+ "nigeria": [
+  "Nigeria",
+  [
+   [
+    "Ambulance, fire, police",
+    "112"
+   ]
+  ]
+ ],
+ "north-macedonia": [
+  "North Macedonia",
+  [
+   [
+    "Ambulance",
+    "194"
+   ],
+   [
+    "Police",
+    "192"
+   ]
+  ]
+ ],
+ "norway": [
+  "Norway",
+  [
+   [
+    "Fire",
+    "110"
+   ],
+   [
+    "Police",
+    "112"
+   ],
+   [
+    "Ambulance",
+    "113"
+   ]
+  ]
+ ],
+ "oman": [
+  "Oman",
+  [
+   [
+    "Ambulance, fire, police",
+    "9999"
+   ]
+  ]
+ ],
+ "pakistan": [
+  "Pakistan",
+  [
+   [
+    "Ambulance, fire",
+    "1122"
+   ],
+   [
+    "Police",
+    "15"
+   ]
+  ]
+ ],
+ "palau": [
+  "Palau",
+  [
+   [
+    "Ambulance, fire, police",
+    "911"
+   ]
+  ]
+ ],
+ "palestine": [
+  "Palestine",
+  [
+   [
+    "Ambulance",
+    "101"
+   ],
+   [
+    "Fire",
+    "102"
+   ],
+   [
+    "Police",
+    "100"
+   ]
+  ]
+ ],
+ "panama": [
+  "Panama",
+  [
+   [
+    "Ambulance, fire, police",
+    "911"
+   ],
+   [
+    "Ambulance",
+    "103"
+   ],
+   [
+    "Fire",
+    "103"
+   ],
+   [
+    "Police",
+    "104"
+   ]
+  ]
+ ],
+ "papua-new-guinea": [
+  "Papua New Guinea",
+  [
+   [
+    "Ambulance",
+    "111"
+   ],
+   [
+    "Fire",
+    "110"
+   ],
+   [
+    "Police",
+    "112"
+   ]
+  ]
+ ],
+ "paraguay": [
+  "Paraguay",
+  [
+   [
+    "Ambulance",
+    "141"
+   ],
+   [
+    "Fire",
+    "132"
+   ],
+   [
+    "Police",
+    "911"
+   ]
+  ]
+ ],
+ "peru": [
+  "Peru",
+  [
+   [
+    "Ambulance",
+    "106"
+   ],
+   [
+    "Fire",
+    "116"
+   ],
+   [
+    "Police",
+    "105"
+   ]
+  ]
+ ],
+ "philippines": [
+  "Philippines",
+  [
+   [
+    "Ambulance, fire, police",
+    "911"
+   ]
+  ]
+ ],
+ "poland": [
+  "Poland",
+  [
+   [
+    "Ambulance",
+    "999"
+   ],
+   [
+    "Fire",
+    "998"
+   ],
+   [
+    "Police",
+    "997"
+   ]
+  ]
+ ],
+ "portugal": [
+  "Portugal",
+  [
+   [
+    "Ambulance, fire, police",
+    "112"
+   ]
+  ]
+ ],
+ "qatar": [
+  "Qatar",
+  [
+   [
+    "Ambulance, fire, police",
+    "999"
+   ]
+  ]
+ ],
+ "reunion": [
+  "R\u00e9union",
+  [
+   [
+    "Ambulance, fire, police",
+    "112"
+   ],
+   [
+    "Ambulance",
+    "15"
+   ],
+   [
+    "Fire",
+    "18"
+   ],
+   [
+    "Police",
+    "17"
+   ]
+  ]
+ ],
+ "romania": [
+  "Romania",
+  [
+   [
+    "Ambulance, fire, police",
+    "112"
+   ]
+  ]
+ ],
+ "russia": [
+  "Russia",
+  [
+   [
+    "Ambulance, fire, police",
+    "112"
+   ]
+  ]
+ ],
+ "rwanda": [
+  "Rwanda",
+  [
+   [
+    "Ambulance",
+    "112"
+   ],
+   [
+    "Police",
+    "112"
+   ],
+   [
+    "Fire",
+    "111"
+   ]
+  ]
+ ],
+ "samoa": [
+  "Samoa",
+  [
+   [
+    "Ambulance, fire, police",
+    "911"
+   ]
+  ]
+ ],
+ "san-marino": [
+  "San Marino",
+  [
+   [
+    "Ambulance",
+    "118"
+   ],
+   [
+    "Fire",
+    "115"
+   ],
+   [
+    "Police",
+    "112"
+   ],
+   [
+    "Police",
+    "113"
+   ]
+  ]
+ ],
+ "sao-tome-and-principe": [
+  "Sao Tome & Pr\u00edncipe",
+  [
+   [
+    "Ambulance",
+    "2222222"
+   ],
+   [
+    "Fire",
+    "112"
+   ],
+   [
+    "Police",
+    "113"
+   ],
+   [
+    "Police",
+    "2222222"
+   ]
+  ]
+ ],
+ "saudi-arabia": [
+  "Saudi Arabia",
+  [
+   [
+    "Ambulance, fire, police",
+    "911"
+   ]
+  ]
+ ],
+ "senegal": [
+  "Senegal",
+  [
+   [
+    "Ambulance",
+    "15"
+   ],
+   [
+    "Fire",
+    "18"
+   ],
+   [
+    "Police",
+    "17"
+   ]
+  ]
+ ],
+ "serbia": [
+  "Serbia",
+  [
+   [
+    "All emergencies",
+    "112"
+   ],
+   [
+    "Ambulance",
+    "194"
+   ],
+   [
+    "Fire",
+    "193"
+   ],
+   [
+    "Police",
+    "192"
+   ]
+  ]
+ ],
+ "seychelles": [
+  "Seychelles",
+  [
+   [
+    "Ambulance, fire, police",
+    "999"
+   ]
+  ]
+ ],
+ "sierra-leone": [
+  "Sierra Leone",
+  [
+   [
+    "Ambulance, fire, police",
+    "117"
+   ]
+  ]
+ ],
+ "singapore": [
+  "Singapore",
+  [
+   [
+    "Ambulance and fire",
+    "995"
+   ],
+   [
+    "Police",
+    "999"
+   ]
+  ]
+ ],
+ "sint-maarten": [
+  "Sint Maarten",
+  [
+   [
+    "Ambulance",
+    "911"
+   ],
+   [
+    "Fire",
+    "919"
+   ],
+   [
+    "Police",
+    "911"
+   ],
+   [
+    "Coastguard",
+    "913"
+   ]
+  ]
+ ],
+ "slovakia": [
+  "Slovakia",
+  [
+   [
+    "Ambulance",
+    "155"
+   ],
+   [
+    "Fire",
+    "150"
+   ],
+   [
+    "Police",
+    "158"
+   ],
+   [
+    "Mountain Rescue",
+    "153"
+   ]
+  ]
+ ],
+ "slovenia": [
+  "Slovenia",
+  [
+   [
+    "Police",
+    "113"
+   ],
+   [
+    "Ambulance, fire and mountain rescue",
+    "112"
+   ]
+  ]
+ ],
+ "solomon-islands": [
+  "Solomon Islands",
+  [
+   [
+    "Ambulance",
+    "111"
+   ],
+   [
+    "Fire",
+    "988"
+   ],
+   [
+    "Police",
+    "999"
+   ]
+  ]
+ ],
+ "somalia": [
+  "Somalia",
+  [
+   [
+    "Ambulance",
+    "999"
+   ],
+   [
+    "Fire",
+    "555"
+   ],
+   [
+    "Police",
+    "888"
+   ]
+  ]
+ ],
+ "south-africa": [
+  "South Africa",
+  [
+   [
+    "All emergencies from mobiles",
+    "112"
+   ],
+   [
+    "Ambulance and fire",
+    "10177"
+   ],
+   [
+    "Police",
+    "10111"
+   ]
+  ]
+ ],
+ "south-korea": [
+  "South Korea",
+  [
+   [
+    "Ambulance",
+    "119"
+   ],
+   [
+    "Fire",
+    "119"
+   ],
+   [
+    "Police",
+    "112"
+   ]
+  ]
+ ],
+ "spain": [
+  "Spain",
+  [
+   [
+    "Ambulance, fire, police",
+    "112"
+   ]
+  ]
+ ],
+ "sri-lanka": [
+  "Sri Lanka",
+  [
+   [
+    "Fire and Rescue",
+    "111"
+   ],
+   [
+    "Police",
+    "118"
+   ],
+   [
+    "Police",
+    "119"
+   ],
+   [
+    "Emergency Police Mobile Squad",
+    "0115717171"
+   ],
+   [
+    "Tourist Police",
+    "0112421052"
+   ]
+  ]
+ ],
+ "st-helena-ascension-and-tristan-da-cunha": [
+  "St Helena, Ascension and Tristan da Cunha",
+  [
+   [
+    "Ambulance, fire, police",
+    "999"
+   ]
+  ]
+ ],
+ "st-kitts-and-nevis": [
+  "St Kitts and Nevis",
+  [
+   [
+    "Ambulance",
+    "911"
+   ],
+   [
+    "Fire",
+    "333"
+   ],
+   [
+    "Police",
+    "911"
+   ],
+   [
+    "Coastguard",
+    "4658484"
+   ],
+   [
+    "Coastguard",
+    "4669280"
+   ]
+  ]
+ ],
+ "st-martin-and-st-barthelemy": [
+  "St Martin and St Barth\u00e9lemy",
+  [
+   [
+    "Ambulance, fire, police",
+    "112"
+   ],
+   [
+    "Ambulance",
+    "15"
+   ],
+   [
+    "Fire",
+    "18"
+   ],
+   [
+    "Police",
+    "17"
+   ]
+  ]
+ ],
+ "st-pierre-and-miquelon": [
+  "St Pierre & Miquelon",
+  [
+   [
+    "Ambulance, fire, police",
+    "112"
+   ],
+   [
+    "Ambulance",
+    "15"
+   ],
+   [
+    "Fire",
+    "18"
+   ],
+   [
+    "Police",
+    "17"
+   ]
+  ]
+ ],
+ "st-vincent-and-the-grenadines": [
+  "St Vincent and the Grenadines",
+  [
+   [
+    "Ambulance, fire, police",
+    "911"
+   ],
+   [
+    "Ambulance, fire, police",
+    "999"
+   ],
+   [
+    "Ambulance",
+    "911"
+   ]
+  ]
+ ],
+ "sudan": [
+  "Sudan",
+  [
+   [
+    "Ambulance, fire, police",
+    "999"
+   ]
+  ]
+ ],
+ "suriname": [
+  "Suriname",
+  [
+   [
+    "Ambulance, fire, police",
+    "115"
+   ],
+   [
+    "Ambulance",
+    "113"
+   ],
+   [
+    "Fire",
+    "110"
+   ]
+  ]
+ ],
+ "sweden": [
+  "Sweden",
+  [
+   [
+    "Ambulance, fire, police",
+    "112"
+   ]
+  ]
+ ],
+ "switzerland": [
+  "Switzerland",
+  [
+   [
+    "Ambulance, fire, police",
+    "112"
+   ],
+   [
+    "Ambulance",
+    "144"
+   ],
+   [
+    "Fire",
+    "118"
+   ],
+   [
+    "Police",
+    "117"
+   ]
+  ]
+ ],
+ "taiwan": [
+  "Taiwan",
+  [
+   [
+    "Ambulance and fire",
+    "119"
+   ],
+   [
+    "Police",
+    "110"
+   ],
+   [
+    "Coastguard",
+    "118"
+   ]
+  ]
+ ],
+ "tanzania": [
+  "Tanzania",
+  [
+   [
+    "Ambulance, fire, police",
+    "112"
+   ]
+  ]
+ ],
+ "thailand": [
+  "Thailand",
+  [
+   [
+    "Ambulance, fire, police",
+    "191"
+   ],
+   [
+    "Ambulance",
+    "1669"
+   ],
+   [
+    "Fire",
+    "199"
+   ],
+   [
+    "Police",
+    "191"
+   ],
+   [
+    "Tourist police",
+    "1155"
+   ]
+  ]
+ ],
+ "the-bahamas": [
+  "The Bahamas",
+  [
+   [
+    "Ambulance, fire, police",
+    "911"
+   ],
+   [
+    "Ambulance, fire, police",
+    "919"
+   ]
+  ]
+ ],
+ "togo": [
+  "Togo",
+  [
+   [
+    "Ambulance",
+    "8200"
+   ],
+   [
+    "Fire",
+    "118"
+   ],
+   [
+    "Police",
+    "117"
+   ],
+   [
+    "Police",
+    "177"
+   ]
+  ]
+ ],
+ "trinidad-and-tobago": [
+  "Trinidad and Tobago",
+  [
+   [
+    "Ambulance",
+    "811"
+   ],
+   [
+    "Fire",
+    "990"
+   ],
+   [
+    "Police",
+    "999"
+   ]
+  ]
+ ],
+ "tunisia": [
+  "Tunisia",
+  [
+   [
+    "Ambulance",
+    "190"
+   ],
+   [
+    "Fire and car accidents",
+    "198"
+   ],
+   [
+    "Police (when in towns and cities)",
+    "197"
+   ]
+  ]
+ ],
+ "turkey": [
+  "Turkey",
+  [
+   [
+    "Ambulance, fire, police",
+    "112"
+   ]
+  ]
+ ],
+ "turks-and-caicos-islands": [
+  "Turks and Caicos Islands (British Overseas Territory)",
+  [
+   [
+    "Ambulance, fire, police",
+    "911"
+   ]
+  ]
+ ],
+ "tuvalu": [
+  "Tuvalu",
+  [
+   [
+    "Ambulance",
+    "999"
+   ],
+   [
+    "Fire",
+    "000"
+   ],
+   [
+    "Police",
+    "911"
+   ]
+  ]
+ ],
+ "uganda": [
+  "Uganda",
+  [
+   [
+    "Ambulance, fire, police",
+    "999"
+   ]
+  ]
+ ],
+ "ukraine": [
+  "Ukraine",
+  [
+   [
+    "Ambulance",
+    "103"
+   ],
+   [
+    "Fire",
+    "101"
+   ],
+   [
+    "Police",
+    "102"
+   ]
+  ]
+ ],
+ "united-arab-emirates": [
+  "United Arab Emirates",
+  [
+   [
+    "Ambulance",
+    "998"
+   ],
+   [
+    "Fire",
+    "997"
+   ],
+   [
+    "Police",
+    "999"
+   ]
+  ]
+ ],
+ "uruguay": [
+  "Uruguay",
+  [
+   [
+    "Ambulance, fire, police",
+    "911"
+   ]
+  ]
+ ],
+ "usa": [
+  "United States (USA)",
+  [
+   [
+    "Ambulance, fire, police",
+    "911"
+   ]
+  ]
+ ],
+ "uzbekistan": [
+  "Uzbekistan",
+  [
+   [
+    "Ambulance",
+    "103"
+   ],
+   [
+    "Fire",
+    "101"
+   ],
+   [
+    "Police",
+    "102"
+   ]
+  ]
+ ],
+ "vanuatu": [
+  "Vanuatu",
+  [
+   [
+    "Ambulance",
+    "115"
+   ],
+   [
+    "Fire",
+    "113"
+   ],
+   [
+    "Police",
+    "111"
+   ],
+   [
+    "Police",
+    "22222"
+   ]
+  ]
+ ],
+ "venezuela": [
+  "Venezuela",
+  [
+   [
+    "Ambulance, fire, police",
+    "911"
+   ]
+  ]
+ ],
+ "vietnam": [
+  "Vietnam",
+  [
+   [
+    "Ambulance",
+    "115"
+   ],
+   [
+    "Fire",
+    "114"
+   ],
+   [
+    "Police",
+    "113"
+   ],
+   [
+    "National search and rescue",
+    "112"
+   ]
+  ]
+ ],
+ "wallis-and-futuna": [
+  "Wallis & Futuna Islands",
+  [
+   [
+    "Ambulance",
+    "15"
+   ],
+   [
+    "Fire",
+    "18"
+   ],
+   [
+    "Police",
+    "17"
+   ]
+  ]
+ ],
+ "western-sahara": [
+  "Western Sahara",
+  [
+   [
+    "Ambulance, fire, police",
+    "150"
+   ]
+  ]
+ ],
+ "yemen": [
+  "Yemen",
+  [
+   [
+    "Ambulance",
+    "191"
+   ],
+   [
+    "Fire",
+    "191"
+   ],
+   [
+    "Police",
+    "199"
+   ],
+   [
+    "Police",
+    "194"
+   ]
+  ]
+ ],
+ "zambia": [
+  "Zambia",
+  [
+   [
+    "Police",
+    "991"
+   ],
+   [
+    "Ambulance",
+    "992"
+   ],
+   [
+    "Fire",
+    "993"
+   ]
+  ]
+ ],
+ "zimbabwe": [
+  "Zimbabwe",
+  [
+   [
+    "Ambulance, fire, police",
+    "112"
+   ]
+  ]
+ ],
+ "united-kingdom": [
+  "United Kingdom",
+  [
+   [
+    "Emergency",
+    "999"
+   ],
+   [
+    "Emergency",
+    "112"
+   ]
+  ]
+ ],
+ "malaysia": [
+  "Malaysia",
+  [
+   [
+    "Police and ambulance",
+    "999"
+   ],
+   [
+    "Fire",
+    "994"
+   ],
+   [
+    "Ambulance (mobile)",
+    "112"
+   ]
+  ]
+ ],
+ "monaco": [
+  "Monaco",
+  [
+   [
+    "Emergency (mobile)",
+    "112"
+   ],
+   [
+    "Emergency (landline)",
+    "18"
+   ]
+  ]
+ ],
+ "tajikistan": [
+  "Tajikistan",
+  [
+   [
+    "Ambulance (mobile)",
+    "103"
+   ],
+   [
+    "Fire (mobile)",
+    "101"
+   ],
+   [
+    "Police (mobile)",
+    "102"
+   ]
+  ]
+ ],
+ "turkmenistan": [
+  "Turkmenistan",
+  [
+   [
+    "Ambulance (mobile)",
+    "003"
+   ],
+   [
+    "Fire (mobile)",
+    "001"
+   ],
+   [
+    "Police (mobile)",
+    "002"
+   ]
+  ]
+ ],
+ "finland": [
+  "Finland",
+  [
+   [
+    "Emergency",
+    "112"
+   ]
+  ]
+ ]
+}

@@ -1,0 +1,86 @@
+[
+ {
+  "name": "amrita",
+  "west": 76.768,
+  "north": 11.0,
+  "width": 2784,
+  "height": 3072,
+  "url": "https://esa-worldcover-s2.s3.eu-central-1.amazonaws.com/rgbnir/2021/N10/ESA_WorldCover_10m_2021_v200_N10E076_S2RGBNIR.tif",
+  "files": {
+   "amrita-rgb.webp": "c215a08f61c4e8fa859cb474e55e6c3678311027f2bc6cd8d21b3b9884113e05",
+   "amrita-ndvi.webp": "fcbadceba2f3cfce33a4711507a04aa53951772a743fdb761e1cc49b222eca97"
+  }
+ },
+ {
+  "name": "hyderabad",
+  "west": 78.42666666666666,
+  "north": 17.402666666666665,
+  "width": 1024,
+  "height": 1024,
+  "url": "https://esa-worldcover-s2.s3.eu-central-1.amazonaws.com/rgbnir/2021/N17/ESA_WorldCover_10m_2021_v200_N17E078_S2RGBNIR.tif",
+  "files": {
+   "hyderabad-rgb.webp": "71aef70733772e16f1106b250bb05c7a4d09ecbb1bb89957337dcd398c7b0577",
+   "hyderabad-ndvi.webp": "b23c7d935ae23fa02119931b91ae6783a1dee3b52bef7fbb60290e62455b96da"
+  }
+ },
+ {
+  "name": "new-york",
+  "west": -74.0,
+  "north": 40.82933333333333,
+  "width": 1024,
+  "height": 1024,
+  "url": "https://esa-worldcover-s2.s3.eu-central-1.amazonaws.com/rgbnir/2021/N40/ESA_WorldCover_10m_2021_v200_N40W074_S2RGBNIR.tif",
+  "files": {
+   "new-york-rgb.webp": "b0cb926892116fe4e19f30a7f91689944c9d21cf3bb15638107249260cfed46e",
+   "new-york-ndvi.webp": "8b705492db9f5000e31aa0b7194c4df89b6044989189344e7df1f5c4904ad2b4"
+  }
+ },
+ {
+  "name": "kochi",
+  "west": 76.256,
+  "north": 10.0,
+  "width": 1024,
+  "height": 1024,
+  "url": "https://esa-worldcover-s2.s3.eu-central-1.amazonaws.com/rgbnir/2021/N09/ESA_WorldCover_10m_2021_v200_N09E076_S2RGBNIR.tif",
+  "files": {
+   "kochi-rgb.webp": "23b7d5c18ca81f290fa63d1dd29d3aa9473e7253f82195b85886d3a796ec5258",
+   "kochi-ndvi.webp": "113fcd9b1d56d9d781d70e56c1db90f45ce92a8801570491ed90a28db302158c"
+  }
+ },
+ {
+  "name": "munnar",
+  "west": 77.0,
+  "north": 10.146666666666667,
+  "width": 1024,
+  "height": 1024,
+  "url": "https://esa-worldcover-s2.s3.eu-central-1.amazonaws.com/rgbnir/2021/N10/ESA_WorldCover_10m_2021_v200_N10E077_S2RGBNIR.tif",
+  "files": {
+   "munnar-rgb.webp": "a8c8b2a32394f8bd6697dddce57f7cdb4f46f7c4576169f2437b44ea1e5076ca",
+   "munnar-ndvi.webp": "51f22685af3d2a9b4da94add5a1b80b066a63e739e6303357f2f83115e95c041"
+  }
+ },
+ {
+  "name": "coimbatore",
+  "west": 76.93866666666666,
+  "north": 11.061333333333334,
+  "width": 736,
+  "height": 736,
+  "url": "https://esa-worldcover-s2.s3.eu-central-1.amazonaws.com/rgbnir/2021/N11/ESA_WorldCover_10m_2021_v200_N11E076_S2RGBNIR.tif",
+  "files": {
+   "coimbatore-rgb.webp": "527bff62877f2825f6427090b19e2febcb932e64c8fc2e5e79bf5c050e281d71",
+   "coimbatore-ndvi.webp": "56d0a4993a6f878688dc5f2e0591848a1c9360f8b90ab4922e1b7a9a54103991"
+  }
+ },
+ {
+  "name": "everest",
+  "west": 86.85333333333334,
+  "north": 28.0,
+  "width": 1024,
+  "height": 1024,
+  "url": "https://esa-worldcover-s2.s3.eu-central-1.amazonaws.com/rgbnir/2021/N27/ESA_WorldCover_10m_2021_v200_N27E086_S2RGBNIR.tif",
+  "files": {
+   "everest-rgb.webp": "02f4f736e7f1f3832811235681f96cfac40b3459f89a5dab380b9ed8a5c03829",
+   "everest-ndvi.webp": "e4e301351fd7224e6e05eb2d621262f6c38d6eaf9b31537221105331eec02965"
+  }
+ }
+]

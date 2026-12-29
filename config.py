@@ -1,13 +1,15 @@
 """
 ReliefRank settings. Every option is a variable here (no command-line arguments),
-so every script runs with Ctrl+F5. The only secret, GEMINI_API_KEY, is read from .env.
+so every script runs with Ctrl+F5. Credentials are read from .env.
 """
 import os
+import sys
 from pathlib import Path
 
 # ---------- Paths ----------
 ROOT_DIR = Path(__file__).resolve().parent
-DATA_DIR = ROOT_DIR / "data"
+HOME = Path(sys.executable).resolve().parent if getattr(sys, "frozen", False) else ROOT_DIR
+DATA_DIR = HOME / "data"
 DB_PATH = DATA_DIR / "reliefrank.db"
 DEMO_MESSAGES_PATH = DATA_DIR / "demo_messages.json"
 PACKS_DIR = ROOT_DIR / "packs"
@@ -26,21 +28,23 @@ def _load_env_file(path: Path) -> None:
         os.environ.setdefault(key.strip(), value.strip().strip('"').strip("'"))
 
 
-_load_env_file(ROOT_DIR / ".env")
+_load_env_file(HOME / ".env")
+DESK_KEY = os.getenv("RR_DESK_KEY")
+AGENCIES = os.getenv("RR_AGENCIES", "[]")
 
 # ---------- Gemma backend ----------
 BACKEND = "ollama"                      # "ollama" (offline) or "gemini" (API)
 OLLAMA_URL = "http://localhost:11434"
-OLLAMA_MODEL = "gemma4:e4b"             # switch to the E2B tag if E4B is slow
+OLLAMA_MODEL = os.getenv("RR_MODEL", "gemma4:e4b")
 GEMINI_MODEL = "gemma-4"                # confirm exact model name
 GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY", "")   # set in .env, never here
 LLM_TIMEOUT_SECONDS = 60
 LLM_RETRIES = 1                         # retry broken JSON once
 
 # ---------- Server ----------
-HOST = "127.0.0.1"
-PORT = 8000
-OPEN_BROWSER = True
+HOST = os.getenv("RR_HOST", "127.0.0.1")
+PORT = int(os.getenv("RR_PORT", "8000"))
+OPEN_BROWSER = os.getenv("RR_BROWSER", "1") == "1"
 
 # ---------- Validation ----------
 MIN_CONFIDENCE = 0.5                    # below this, location/phone counts as missing

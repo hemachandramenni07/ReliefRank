@@ -6,6 +6,9 @@ End to end: one raw message -> one stored, scored case.
 Gemma is called only inside extract. Everything after it is plain code.
 """
 import inspect
+import threading
+
+write_lock = threading.RLock()
 
 import config
 from reliefrank import store
@@ -50,13 +53,23 @@ def _find(mod, *names):
 # ---------- steps ----------
 
 def run_extract(text: str) -> dict:
+    import socket
+    from reliefrank.local import read_message
+    if config.BACKEND == "ollama":
+        try:
+            with socket.create_connection(("127.0.0.1", 11434), timeout=.3):
+                pass
+        except OSError:
+            return read_message(text)
     fn = _find(_extract_mod, "extract", "extract_message", "run")
     if fn is None:
         raise RuntimeError("reliefrank/extract.py has no extract() function yet")
     result = _call(fn, text, config.ACTIVE_PACK)
     if hasattr(result, "__dataclass_fields__"):
         result = result.__dict__
-    return result or {}
+    if not result or not result.get("_meta", {}).get("ok", True):
+        return read_message(text)
+    return result
 
 
 def _fallback_validate(case: Case) -> None:
@@ -153,14 +166,15 @@ def process_message(text: str, received_at: str = None, message_id: str = None) 
     case = run_validate(case)
     case = run_geo(case)
 
-    existing = find_duplicate(case, store.open_cases())
-    if existing is not None:
-        case = merge(existing, case)
-        case = run_validate(case)
-        case = run_geo(case)
-
-    apply_score(case)
-    return store.save_case(case)
+    with write_lock:
+        # Structured SOS submissions have their own receipt and must stay separate.
+        existing = find_duplicate(case, [c for c in store.open_cases()
+                                         if not c.case_id.startswith("s_")])
+        if existing is not None:
+            case = merge(existing, case)
+            case = run_validate(case)
+            case = run_geo(case)
+        return store.save_case(apply_score(case))
 
 
 def process_batch(texts: list) -> list:

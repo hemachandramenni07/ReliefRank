@@ -37,7 +37,7 @@ def missing_fields(case):
 def build_call_script(case, pack="en"):
     """Return the call script text for one case (a dict using the models.py field names)."""
     t = load_template(pack)
-    missing = missing_fields(case)
+    missing = ["location_text" if k == "location" else k for k in missing_fields(case)]
     about = ""
     if case.get("location_text") and "location_text" not in missing:
         about = f" from {case['location_text']}"

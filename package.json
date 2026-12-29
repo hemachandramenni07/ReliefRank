@@ -1,0 +1,12 @@
+{
+  "name": "reliefrank-earth",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build-earth.mjs"
+  },
+  "dependencies": {
+    "cesium": "1.148.1",
+    "pmtiles": "4.3.0"
+  }
+}

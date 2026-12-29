@@ -1,0 +1,356 @@
+#earth {
+  position: absolute;
+  inset: 0;
+  z-index: 4;
+  isolation: isolate;
+  background: #040812;
+  overflow: hidden;
+  color: #edf6ff;
+}
+#earth[hidden],
+#earth [hidden] {
+  display: none !important;
+}
+#earth-view {
+  position: absolute;
+  inset: 0;
+}
+#earth .cesium-viewer-bottom {
+  max-width: 100%;
+  font-size: 11px;
+  z-index: 1;
+}
+#earth .cesium-credit-logoContainer img[alt='Google'] {
+  margin: 0 16px;
+  background: white;
+  padding: 1px 5px;
+  border-radius: 2px;
+}
+#earth .cesium-credit-logoContainer img {
+  max-height: 22px;
+}
+.e-pane,
+.e-key,
+.e-tool,
+.e-source,
+.e-diag {
+  background: #101c2bf5;
+  border: 1px solid #aec6e133;
+  box-shadow: 0 6px 24px #02091755;
+  border-radius: 16px;
+}
+.e-head,
+.e-tools,
+.e-foot,
+.e-diag,
+.e-info,
+.e-options,
+.e-source {
+  position: absolute;
+  z-index: 2;
+}
+.e-head {
+  top: 18px;
+  left: 20px;
+  width: min(360px, 43%);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 15px;
+}
+#earth .e-head input {
+  margin: 0;
+  border: 0;
+  font-size: 14px;
+  background: none;
+  padding: 12px 0;
+  min-width: 0;
+}
+.e-head > svg,
+.e-title > svg {
+  color: var(--mint);
+}
+.e-results {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 55px;
+  overflow: auto;
+  max-height: 45vh;
+  padding: 6px;
+}
+#earth .e-results button {
+  display: block;
+  text-align: left;
+  padding: 9px 11px;
+  width: 100%;
+  border-radius: 9px;
+}
+.e-results button:hover,
+.e-tool button:hover,
+.e-key:hover {
+  background: #213447;
+}
+.e-tools {
+  display: flex;
+  top: 18px;
+  right: 20px;
+  gap: 9px;
+}
+#earth .e-key,
+.e-tool button {
+  min-height: 46px;
+  padding: 0 15px;
+  font-size: 13px;
+}
+.e-tool {
+  display: flex;
+  flex-direction: column;
+  position: absolute;
+  right: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+  padding: 4px;
+  z-index: 2;
+}
+.e-tool button {
+  width: 43px;
+  padding: 0;
+  border-radius: 10px;
+}
+.e-tool button + button {
+  border-top: 1px solid #ffffff14;
+}
+.e-tool svg {
+  width: 19px;
+  height: 19px;
+}
+#e-north {
+  position: relative;
+  font-size: 10px;
+  align-items: end;
+  padding-bottom: 2px;
+}
+#e-needle {
+  position: absolute;
+  top: 3px;
+  background: linear-gradient(#ff6865 50%, #e2f0ff 50%);
+  clip-path: polygon(50% 0, 80% 50%, 50% 100%, 20% 50%);
+  width: 24px;
+  height: 25px;
+}
+#earth .e-on {
+  background: #154140;
+  color: #6bf4d6;
+}
+.e-options {
+  top: 76px;
+  right: 20px;
+  width: 305px;
+  max-height: calc(100% - 116px);
+  overflow: auto;
+  padding: 16px;
+  z-index: 3;
+}
+.e-title {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 16px;
+  font-weight: 800;
+}
+.e-title button {
+  margin-left: auto;
+}
+.e-options select,
+.e-options input[type='number'] {
+  font-size: 13px;
+  min-height: 38px;
+  padding: 8px;
+}
+.e-options label {
+  margin: 12px 0 0;
+  font-size: 12px;
+  display: block;
+}
+.e-options input[type='range'] {
+  min-height: 26px;
+  padding: 0;
+  accent-color: var(--mint);
+}
+.e-options input[type='checkbox'] {
+  accent-color: var(--mint);
+  vertical-align: middle;
+}
+.e-options small {
+  margin-top: 7px;
+  font-size: 11px;
+}
+.e-foot {
+  left: 20px;
+  bottom: 38px;
+  display: flex;
+  gap: 9px;
+  align-items: center;
+}
+#earth .e-foot .sos {
+  padding: 0 18px;
+  min-height: 46px;
+  font-size: 14px;
+}
+.e-source {
+  right: 20px;
+  bottom: 38px;
+  padding: 10px 14px;
+  pointer-events: none;
+  font-size: 12px;
+  max-width: 44%;
+  text-align: right;
+}
+.e-source strong {
+  display: block;
+  color: #88efdd;
+  letter-spacing: 0.3px;
+}
+.e-source small {
+  font-size: 11px;
+  margin-top: 3px;
+}
+.e-info {
+  left: 20px;
+  bottom: 96px;
+  width: min(320px, 40%);
+  padding: 14px 16px;
+}
+.e-info h2 {
+  line-height: 1.25;
+  font-size: 16px;
+  max-width: 90%;
+}
+.e-info small {
+  margin: 4px 0;
+}
+.e-info .link {
+  font-size: 13px;
+}
+.e-diag {
+  right: 86px;
+  top: 82px;
+  white-space: pre-line;
+  font:
+    12px/1.7 Consolas,
+    monospace;
+  padding: 12px;
+  pointer-events: none;
+}
+#earth .e-options .row {
+  gap: 10px;
+}
+.e-options .row > * {
+  flex: 1;
+}
+.e-options .row button {
+  flex: 0;
+}
+.e-info > button:first-child {
+  float: right;
+  min-height: 26px;
+}
+#earth .cesium-widget-credits {
+  background: #071320c9;
+  padding: 2px 6px;
+}
+@media (max-width: 800px) {
+  .e-tools {
+    top: 10px;
+    right: 9px;
+    gap: 4px;
+  }
+  #earth .e-key {
+    padding: 0 10px;
+    min-height: 42px;
+    gap: 5px;
+    font-size: 12px;
+  }
+  .e-head {
+    top: 10px;
+    left: 9px;
+    width: calc(100% - 151px);
+    padding: 0 10px;
+  }
+  #earth .e-head input {
+    min-height: 40px;
+    font-size: 13px;
+  }
+  .e-tools .e-key span,
+  .e-foot .sos span {
+    display: none;
+  }
+  .e-options {
+    top: 60px;
+    right: 9px;
+    max-width: calc(100% - 18px);
+    max-height: calc(100% - 106px);
+  }
+  .e-tool {
+    right: 9px;
+    top: 43%;
+    padding: 2px;
+  }
+  .e-tool button {
+    width: 36px;
+    min-height: 40px;
+  }
+  .e-foot {
+    left: 9px;
+    bottom: 46px;
+    gap: 5px;
+  }
+  #earth .e-foot .sos {
+    min-height: 42px;
+    padding: 0 12px;
+  }
+  .e-source {
+    left: 9px;
+    right: auto;
+    bottom: 94px;
+    max-width: calc(100% - 70px);
+    text-align: left;
+    padding: 7px 10px;
+  }
+  .e-source small {
+    font-size: 10px;
+  }
+  .e-info {
+    left: 9px;
+    width: calc(100% - 67px);
+    bottom: 166px;
+    padding: 10px 12px;
+  }
+  .e-diag {
+    top: 58px;
+    right: auto;
+    left: 9px;
+    font-size: 10px;
+  }
+  .e-info h2 {
+    font-size: 14px;
+  }
+}
+@media (max-height: 570px) {
+  .e-tool {
+    top: 55%;
+  }
+  .e-tool button {
+    min-height: 32px;
+  }
+  .e-source {
+    display: none;
+  }
+  .e-info {
+    bottom: 100px;
+  }
+  .e-tool button:nth-last-child(2) {
+    display: none;
+  }
+}

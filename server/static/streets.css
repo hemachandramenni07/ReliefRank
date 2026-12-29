@@ -1,0 +1,409 @@
+#viewport {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  isolation: isolate;
+}
+#overlay {
+  z-index: 1;
+}
+#world > .panel,
+#world > .controls,
+#mapcredits,
+#trafficInfo,
+#coverage,
+#loading {
+  z-index: 2;
+}
+#sheet {
+  z-index: 3;
+}
+#world {
+  background: #0a1930;
+}
+#world canvas {
+  width: auto;
+  height: auto;
+}
+#world .panel {
+  color: #293442;
+  background: white;
+  border: 1px solid #0001;
+  box-shadow:
+    0 2px 5px #22385826,
+    0 1px 3px #22385817;
+}
+#world button:hover {
+  color: #1967d2;
+  filter: none;
+}
+.searchbox {
+  position: absolute;
+  top: 22px;
+  left: 390px;
+  width: 300px;
+  min-height: 51px;
+  padding: 0 20px;
+  gap: 13px;
+  justify-content: flex-start;
+  font-size: 14px;
+  border-radius: 30px;
+}
+.searchbox span {
+  color: #657183;
+  font-weight: 600;
+}
+#world .location {
+  top: 83px;
+  left: 390px;
+  border-radius: 18px;
+}
+.location button {
+  min-height: 36px;
+  padding: 6px 13px;
+  gap: 9px;
+}
+.location button > span {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+}
+.location small {
+  color: #687381;
+  font-size: 11px;
+}
+.location svg:first-child {
+  color: #0a78cd;
+  width: 16px;
+}
+.modes {
+  border-radius: 28px;
+}
+#world .modes button {
+  border-radius: 24px;
+}
+#world .modes .selected,
+#world .controls .selected,
+#links.selected {
+  color: #1456a4;
+  background: #dceaff;
+}
+.controls button + button {
+  border-top-color: #d7dce1;
+}
+#world .controls .compass {
+  border-radius: 26px;
+}
+#needle {
+  background: linear-gradient(#ea4335 50%, #b3bbc6 50%);
+}
+#bearing,
+#spot small,
+#spot p {
+  color: #5e6775;
+}
+.controls .panel > button:hover {
+  background: #eff5fc;
+}
+.controls [data-do='gps'],
+#spot .link {
+  color: #0b64ca;
+}
+#world .legend {
+  padding: 4px 7px;
+  gap: 0;
+  bottom: 21px;
+  border-radius: 24px;
+}
+.legend button {
+  padding: 0 12px;
+  color: #46576a;
+  border-radius: 22px;
+}
+.legend svg {
+  width: 16px;
+}
+#world.planet .legend {
+  display: none;
+}
+#mapcredits,
+.maplibregl-ctrl-scale {
+  background: #ffffffe5;
+  color: #32465b;
+}
+.maplibregl-ctrl-bottom-right .maplibregl-ctrl-scale {
+  margin: 0 14px 28px;
+  line-height: 16px;
+  border-color: #445772;
+  font-size: 11px;
+}
+#coverage {
+  position: absolute;
+  bottom: 82px;
+  left: 390px;
+  padding: 6px 13px;
+  border-radius: 15px;
+  background: #fff7d6;
+  color: #854b11;
+  font-size: 12px;
+  box-shadow: 0 1px 5px #27282222;
+}
+#spot {
+  z-index: 4 !important;
+}
+#spot .row button {
+  background: #f1f5fc;
+}
+#spot .row .link {
+  width: auto;
+  padding: 0 7px;
+  gap: 4px;
+}
+#spot .row .link svg {
+  width: 15px;
+}
+#spot .row:last-child {
+  flex-wrap: wrap;
+  gap: 4px;
+}
+#world .marker {
+  color: white;
+  width: 32px;
+  height: 32px;
+  background: var(--accent);
+  border: 2px solid #fff;
+  box-shadow: 0 1px 5px #09274d66;
+}
+#world .marker svg {
+  stroke: white;
+  width: 17px;
+  height: 17px;
+}
+#world .marker span {
+  max-width: 147px;
+  color: var(--accent);
+  background: none;
+  border: none;
+  box-shadow: none;
+  font-size: 12px;
+  font-weight: 800;
+  line-height: 1.24;
+  white-space: normal;
+  top: 50%;
+  left: 34px;
+  transform: translateY(-50%);
+  width: max-content;
+  text-align: left;
+  padding: 0;
+  text-shadow:
+    -1px -1px #fff,
+    1px -1px #fff,
+    -1px 1px #fff,
+    1px 1px #fff,
+    0 0 4px white,
+    0 0 5px white;
+}
+#world .marker.west span {
+  left: auto;
+  right: 34px;
+  text-align: right;
+}
+#world .marker.label {
+  height: 0;
+  width: 0;
+  box-shadow: none;
+  border: none;
+}
+#world .marker.label span {
+  color: #495763;
+  font-size: 11px;
+}
+#world .marker.origin {
+  width: 21px;
+  height: 21px;
+  background: #1a73e8;
+  border: 3px solid white;
+  box-shadow:
+    0 0 0 12px #317bfa2e,
+    0 2px 5px #21364d55;
+}
+#world .marker.origin span,
+#world .marker.region span,
+#world .marker.pin span,
+#world .marker.road span,
+#world .marker.incident span {
+  background: #fff;
+  color: #1a4b86;
+  box-shadow: 0 1px 5px #3444523d;
+  padding: 3px 9px;
+  left: 50%;
+  right: auto;
+  text-align: center;
+  top: 30px;
+  transform: translateX(-50%);
+  border-radius: 9px;
+  font-size: 11px;
+}
+#world .marker.region span,
+#world .marker.road span {
+  top: 36px;
+}
+#world .marker.compact {
+  width: 22px;
+  height: 22px;
+}
+#world .marker.picked {
+  scale: 1;
+  box-shadow:
+    0 0 0 6px #347fec44,
+    0 2px 4px #1234;
+}
+#world .marker.picked span {
+  color: #19385c;
+  box-shadow: 0 2px 5px #17283e33;
+  padding: 4px 8px;
+  background: white;
+}
+#world .marker.pin {
+  z-index: 4;
+}
+#world .marker.pin span {
+  top: 35px;
+}
+#overlay > svg path {
+  animation: none;
+  stroke-dasharray: 5 5;
+  stroke-width: 2;
+  opacity: 0.84;
+}
+#overlay > svg {
+  filter: drop-shadow(0 0 1px white);
+}
+.hospital {
+  --accent: #c93551;
+}
+.fire_station {
+  --accent: #ce5208;
+}
+.police {
+  --accent: #235fba;
+}
+.incident,
+.pin {
+  --accent: #d42b27;
+}
+.road {
+  --accent: #ce7811;
+}
+.region {
+  --accent: #008577;
+}
+#sheet .badge {
+  color: color-mix(in srgb, var(--accent) 48%, white);
+}
+#sheet .intro {
+  background: none;
+}
+#results .service {
+  justify-content: start;
+}
+#world.planet #viewport {
+  background: radial-gradient(#17325a, #010715 86%);
+}
+@media (min-width: 901px) and (max-width: 1110px) {
+  #world .location,
+  .legend,
+  .searchbox,
+  #coverage {
+    left: 367px;
+  }
+  .searchbox {
+    width: 242px;
+    padding: 0 14px;
+    font-size: 12px;
+  }
+  .modes button {
+    padding: 0 8px;
+    font-size: 11px;
+  }
+}
+@media (max-width: 900px) {
+  .searchbox {
+    left: 12px;
+    top: 10px;
+    width: calc(100% - 24px);
+    min-height: 44px;
+    font-size: 13px;
+  }
+  #world .location {
+    top: 64px;
+    left: 11px;
+  }
+  .location button {
+    padding: 6px 11px;
+    min-height: 36px;
+  }
+  .location small {
+    display: none;
+  }
+  .modes {
+    top: 64px;
+  }
+  #world .modes button {
+    min-height: 33px;
+  }
+  .controls {
+    top: 113px;
+  }
+  #world .controls button {
+    height: 36px;
+    width: 36px;
+  }
+  #world .controls .compass {
+    height: 56px;
+  }
+  #world .legend {
+    display: flex;
+    bottom: 26px;
+    left: 10px;
+    padding: 2px 4px;
+  }
+  .legend button {
+    font-size: 11px;
+    padding: 0 8px;
+    gap: 4px;
+    min-height: 34px;
+  }
+  #coverage {
+    left: 10px;
+    bottom: 69px;
+    font-size: 11px;
+  }
+  #world .marker.origin span {
+    display: block;
+  }
+  #world .marker {
+    width: 29px;
+    height: 29px;
+  }
+  #world .marker.picked span {
+    display: none;
+  }
+  #world .marker.origin {
+    width: 19px;
+    height: 19px;
+  }
+  #spot {
+    bottom: 70px;
+  }
+}
+@media (max-height: 610px) and (max-width: 900px) {
+  .controls {
+    top: auto;
+    bottom: 20px;
+  }
+  #world .legend {
+    display: none;
+  }
+}

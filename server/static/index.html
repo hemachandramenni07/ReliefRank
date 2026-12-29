@@ -1,30 +1,131 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>ReliefRank</title>
-  <!-- Leaflet is loaded from our own folder, not the internet, so it works offline -->
-  <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
-  <link rel="stylesheet" href="style.css">
-</head>
-<body>
-  <aside class="panel">
-    <h1>ReliefRank</h1>
-    <p class="sub">Flood SOS triage</p>
-
-    <label for="paste">Paste rescue messages</label>
-    <textarea id="paste" placeholder="One message per line" disabled></textarea>
-    <button disabled>Rank messages</button>
-    <p class="note">Pasting goes live once the API is ready.</p>
-
-    <h2>Queue</h2>
-    <ol id="queue"></ol>
-  </aside>
-
-  <main id="map"></main>
-
-  <script src="vendor/leaflet/leaflet.js"></script>
-  <script src="app.js"></script>
-</body>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#0d1622" />
+    <title>ReliefRank · Emergency map</title>
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" href="./icon192.png" />
+    <link rel="apple-touch-icon" href="./icon192.png" />
+    <link rel="stylesheet" href="./vendor/maplibre.css" />
+    <link rel="stylesheet" href="./vendor/leaflet/leaflet.css" />
+    <link rel="stylesheet" href="./style.css" />
+    <script defer src="./vendor/maplibre.js"></script>
+    <script defer src="./vendor/leaflet/leaflet.js"></script>
+    <script defer src="./vendor/icons.js"></script>
+    <script defer src="./vendor/qr.js"></script>
+    <script type="module" src="./app.js"></script>
+    <link rel="stylesheet" href="./streets.css" />
+    <link rel="stylesheet" href="./cesium/Widgets/widgets.css" />
+    <link rel="stylesheet" href="./earth.css" />
+  </head>
+  <body>
+    <header>
+      <button id="brand" data-do="home"><img src="./icon192.png" alt="" />Relief<span>Rank</span></button>
+      <nav>
+        <button class="current" data-do="home"><i data-lucide="map"></i>Map</button>
+        <button data-do="requests"><i data-lucide="radio"></i>My SOS<b id="pending"></b></button>
+        <button data-do="contacts"><i data-lucide="contact-round"></i>Contacts</button>
+        <button data-do="desk"><i data-lucide="headset"></i>Responder<span> desk</span></button>
+      </nav>
+      <div class="right">
+        <button data-do="network" id="network"><b></b>Checking</button
+        ><button data-do="guide" id="guide" title="Quick guide">
+          <i data-lucide="circle-help"></i><span>Quick guide</span>
+        </button>
+      </div>
+    </header>
+    <main>
+      <section id="world" aria-label="Interactive map">
+        <div id="viewport"></div>
+        <div id="overlay"></div>
+        <div id="loading">Opening offline map…</div>
+        <button class="searchbox panel" data-do="search" aria-label="Search offline map">
+          <i data-lucide="search"></i><span>Search places or coordinates</span>
+        </button>
+        <div class="location panel">
+          <button data-do="regions">
+            <i data-lucide="map-pin"></i
+            ><span
+              ><strong id="region">Kochi, Kerala</strong><small id="where">Preview · Saved map</small></span
+            ><i data-lucide="chevron-down"></i>
+          </button>
+        </div>
+        <div class="modes panel">
+          <button id="terrain" class="selected" data-do="terrain"><i data-lucide="map"></i>Map</button>
+          <button id="globe" data-do="globe"><i data-lucide="earth"></i>Globe</button>
+          <button id="traffic" data-do="traffic"><i data-lucide="car-front"></i>Traffic</button>
+        </div>
+        <div id="coverage" hidden></div>
+        <div id="trafficInfo" hidden></div>
+        <section class="controls">
+          <button class="compass panel" data-do="north" aria-label="Reset north">
+            <span>N</span><span id="needle"></span><small id="bearing">0°</small>
+          </button>
+          <div class="panel">
+            <button data-do="plus" aria-label="Zoom in"><i data-lucide="plus"></i></button>
+            <button data-do="minus" aria-label="Zoom out"><i data-lucide="minus"></i></button>
+          </div>
+          <div class="panel">
+            <button id="tilt" data-do="tilt" title="3D terrain and buildings">3D</button>
+            <button data-do="rotate" title="Rotate map"><i data-lucide="rotate-cw"></i></button>
+            <button data-do="compass" title="Device compass"><i data-lucide="compass"></i></button>
+          </div>
+          <button class="panel" data-do="gps" title="Use my location">
+            <i data-lucide="locate-fixed"></i>
+          </button>
+        </section>
+        <button id="mapcredits" data-do="credits">
+          © OpenStreetMap contributors · OpenFreeMap · OpenMapTiles
+        </button>
+        <div class="legend panel">
+          <button data-do="pins" title="Saved pins"><i data-lucide="bookmark"></i>Saved</button
+          ><button data-do="pin" title="Use map center"><i data-lucide="map-pin-plus"></i>Drop pin</button
+          ><button id="links" data-do="links" title="Toggle distance arcs">
+            <i data-lucide="route"></i>Links
+          </button>
+        </div>
+        <span id="ref" hidden></span>
+        <div id="spot" class="panel" hidden></div>
+      </section>
+      <aside id="sheet" class="panel">
+        <button id="handle" data-do="expand" aria-label="Show or hide nearby services"></button>
+        <div class="intro">
+          <div class="eyebrow"><span class="pulse"></span>Emergency assistance</div>
+          <h1>Need help?</h1>
+          <p>Share your location and request help.</p>
+          <div class="actions">
+            <button class="sos" data-do="sos"><i data-lucide="radio-tower"></i>Send SOS</button>
+            <button id="call" data-do="call"><i data-lucide="phone"></i><span>Call 112</span></button>
+          </div>
+          <button class="locate" data-do="gps">
+            <i data-lucide="locate-fixed"></i><span id="gpsText">Use my location</span
+            ><i data-lucide="chevron-right"></i>
+          </button>
+        </div>
+        <div class="near">
+          <div class="row">
+            <h2>Nearby services</h2>
+            <button data-do="all" class="link">View all</button>
+          </div>
+          <div id="filters"></div>
+          <div id="services"></div>
+          <small class="notice"
+            ><i data-lucide="info"></i>Saved places. Verify access and availability. Links show direct
+            distances only.</small
+          >
+        </div>
+      </aside>
+      <section id="earth" aria-label="3D Earth" hidden></section>
+    </main>
+    <dialog id="modal">
+      <div class="row top">
+        <h2 id="title"></h2>
+        <button data-do="close" aria-label="Close"><i data-lucide="x"></i></button>
+      </div>
+      <article id="body"></article>
+    </dialog>
+    <div id="toast" role="status" hidden></div>
+  </body>
 </html>

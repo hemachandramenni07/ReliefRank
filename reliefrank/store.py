@@ -2,6 +2,7 @@
 SQLite storage for cases and raw messages. One row per case, stored as JSON.
 """
 import json
+from contextlib import contextmanager, closing
 import sqlite3
 import threading
 import uuid
@@ -13,15 +14,20 @@ from reliefrank.models import Case
 _lock = threading.Lock()
 
 
+@contextmanager
 def _connect():
     config.DATA_DIR.mkdir(parents=True, exist_ok=True)
     con = sqlite3.connect(config.DB_PATH, check_same_thread=False)
     con.row_factory = sqlite3.Row
-    return con
+    with closing(con), con:
+        yield con
 
 
 def init_db() -> None:
     with _lock, _connect() as con:
+        con.execute("""CREATE TABLE IF NOT EXISTS acknowledgements (
+                           case_id TEXT, partner TEXT, accepted TEXT,
+                           PRIMARY KEY (case_id,partner))""")
         con.execute("""CREATE TABLE IF NOT EXISTS cases (
                            case_id TEXT PRIMARY KEY,
                            score INTEGER,
@@ -37,11 +43,11 @@ def init_db() -> None:
 
 
 def new_case_id() -> str:
-    return "c_" + uuid.uuid4().hex[:8]
+    return "c_" + uuid.uuid4().hex
 
 
 def new_message_id() -> str:
-    return "m_" + uuid.uuid4().hex[:8]
+    return "m_" + uuid.uuid4().hex
 
 
 def now_iso() -> str:
@@ -97,5 +103,6 @@ def update_status(case_id: str, status: str):
 
 def clear_all() -> None:
     with _lock, _connect() as con:
+        con.execute("DELETE FROM acknowledgements")
         con.execute("DELETE FROM cases")
         con.execute("DELETE FROM messages")
