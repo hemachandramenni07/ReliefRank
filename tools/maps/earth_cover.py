@@ -8,6 +8,7 @@ import json
 import math
 import os
 import re
+import sys
 import time
 import zlib
 from concurrent.futures import ThreadPoolExecutor
@@ -18,10 +19,12 @@ import requests
 import tifffile
 from PIL import Image
 
+if not __package__:
+    sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
 import config
 
 CACHE = Path(os.getenv("RR_EARTH_DATA") or config.DATA_DIR / "earth") / "s2"
-OUT = Path(__file__).parent / "server/static/cover"
+OUT = config.ROOT_DIR / "server/static/cover"
 AREAS = [
     ("amrita", 10.90364, 76.89966, 1),
     ("hyderabad", 17.385, 78.4867, 0),

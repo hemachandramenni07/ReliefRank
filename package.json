@@ -3,7 +3,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "build": "node build-earth.mjs"
+    "build": "node tools/build/build-earth.mjs"
   },
   "dependencies": {
     "cesium": "1.148.1",

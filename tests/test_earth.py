@@ -4,7 +4,7 @@ from pathlib import Path
 import unittest
 from unittest.mock import patch
 import zipfile
-import earth_install as installer
+from tools.maps import earth_install as installer
 
 
 class Transfer:

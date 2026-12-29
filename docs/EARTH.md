@@ -23,27 +23,27 @@ $py = ".\.venv\Scripts\python.exe"
 & $py run.py
 ```
 
-Run on the same machine at http://127.0.0.1:8000/ or place the server behind trusted HTTPS for phone installation. Use a trailing slash for a mounted deployment. The test harness mounts the app at /pilot/. WebGL 2 is required for Cesium. A flat emergency map remains available on unsupported devices. See [README](README.md) for installation, storage checks, SMS, QR relay, the responder desk and security considerations.
+Run on the same machine at http://127.0.0.1:8000/ or place the server behind trusted HTTPS for phone installation. Use a trailing slash for a mounted deployment. The test harness mounts the app at /pilot/. WebGL 2 is required for Cesium. A flat emergency map remains available on unsupported devices. See [README](../README.md) for installation, storage checks, SMS, QR relay, the responder desk and security considerations.
 
 ## Build from a checkout
 
-This project uses pnpm and Python. The tested versions are Node 24.24, pnpm 12.15, CesiumJS 1.148.1 and Python 3.12.3. The official reference checkout is tag 1.148.1, commit 04544f78de646f72e4c1420523e7d79d7a8888fa, outside the project. It is unnecessary at runtime.
+Run the commands in this guide from the repository root. This project uses pnpm and Python. The tested versions are Node 24.24, pnpm 12.15, CesiumJS 1.148.1 and Python 3.12.3. The official reference checkout is tag 1.148.1, commit 04544f78de646f72e4c1420523e7d79d7a8888fa, outside the project. It is unnecessary at runtime.
 
 Set the data directory in the build shell. Choose a writable folder with space for the downloads. Git excludes the raw packages and generated assets. The Node build reads its data directory from the process environment.
 
 ```powershell
 $py = ".\.venv\Scripts\python.exe"
 $env:RR_EARTH_DATA = Join-Path $PWD "data\earth"
-& $py -m pip install -r earth-requirements.txt
+& $py -m pip install -r tools/earth-requirements.txt
 pnpm install --frozen-lockfile --ignore-scripts
 $env:RR_INSTALL = "marble"
-& $py earth_install.py
+& $py tools/maps/earth_install.py
 $env:RR_INSTALL = "overview"
-& $py earth_install.py
-& $py fetch_detail.py
-& $py earth_cover.py
+& $py tools/maps/earth_install.py
+& $py tools/maps/fetch_detail.py
+& $py tools/maps/earth_cover.py
 pnpm build
-& $py build_windows.py
+& $py tools/build/build_windows.py
 ```
 
 The final command is Windows only. It writes work/release/dist/ReliefRank-Earth.exe. For a core Natural Earth II build without optional downloads, run pnpm build after installing the locked dependencies in a clean checkout. All runtime paths are relative. A fresh build of the optional datasets can differ as upstream data changes. Bump the cache version in server/static/sw.js when deploying changed assets to existing clients.
@@ -76,7 +76,7 @@ One worker uses up to three parallel requests. The server limits concurrency to 
 
 The app keeps the three newest automatic areas, subject to a conservative 75 MB budget measured before vector compression. The storage meter shows compressed tile payloads. Temporary staging, database overhead, the initial app cache and manual imports take additional space. Browser eviction or deleting site data can remove offline maps. Use the same origin, port and browser profile each time.
 
-The automatic downloader uses server/nearby.py and server/static/near-plan.js, near-worker.js, near-store.js and nearby.js. Run `node --test tests/*.test.mjs` and `python -m unittest discover` for local checks. For a live download test, start the server and run `python verify_nearby.py`. CHECKPORT defaults to 8000. It uses a simulated public Bengaluru fix, real public map data and an isolated Chrome profile. It interrupts the connection, reconnects, reloads offline and checks mobile controls and deletion. It sends no emergency messages.
+The automatic downloader uses server/nearby.py and server/static/near-plan.js, near-worker.js, near-store.js and nearby.js. Run `node --test tests/*.test.mjs` and `python -m unittest discover` for local checks. For a live download test, start the server and run `python tests/browser/verify_nearby.py`. CHECKPORT defaults to 8000. It uses a simulated public Bengaluru fix, real public map data and an isolated Chrome profile. It interrupts the connection, reconnects, reloads offline and checks mobile controls and deletion. It sends no emergency messages.
 
 ## Optional larger and custom data
 
@@ -85,7 +85,7 @@ The same renderer runs across the globe. Detailed structures require mapped foot
 To add a region during a source build, use the following command with an area name, latitude and longitude. The importer reads only nearby blocks from the one-degree Sentinel-2 composite containing that point. Adjacent sheets require separate calls. Each call preserves entries with other names. Rebuild the assets and change the service worker cache version before redistributing the app.
 
 ```powershell
-& $py earth_cover.py --site amrita 10.90364 76.89966 --pad 1
+& $py tools/maps/earth_cover.py --site amrita 10.90364 76.89966 --pad 1
 pnpm build
 ```
 
@@ -94,7 +94,7 @@ The full [Protomaps planet snapshot](https://build.protomaps.com/20261228.pmtile
 ```powershell
 $env:RR_EARTH_DATA = "E:\ReliefRank-data"
 $env:RR_INSTALL = "world"
-& $py earth_install.py
+& $py tools/maps/earth_install.py
 & $py run.py
 ```
 
@@ -110,7 +110,7 @@ $file = Get-Item -LiteralPath "D:\LicensedMaps\site.glb"
   lat=10.90364; lon=76.89966; altitude=450; heading=0; scale=1
 } | ConvertTo-Json | Set-Content -Encoding ascii site.json
 $env:RR_INSTALL = (Resolve-Path site.json).Path
-& $py earth_install.py
+& $py tools/maps/earth_install.py
 & $py run.py
 ```
 
@@ -136,21 +136,21 @@ The app starts with local data. To enable hosted layers, copy .env.example to .e
 
 ## Verification
 
-After installing earth-requirements.txt, use Google Chrome and the following commands.
+After installing tools/earth-requirements.txt, use Google Chrome and the following commands.
 
 ```powershell
 & $py -m unittest discover
 node --test tests/earth.test.mjs tests/nearby.test.mjs tests/surfaces.test.mjs
-& $py verify_browser.py
-& $py verify_earth.py
-& $py verify_packages.py
+& $py tests/browser/verify_browser.py
+& $py tests/browser/verify_earth.py
+& $py tests/browser/verify_packages.py
 ```
 
 To check a running executable instead of the default /pilot/ test server, set the loopback URL below. Use a test instance with streaming disabled. The tests use simulated locations. They never send a real emergency request.
 
 ```powershell
 $env:RR_TEST_URL = "http://127.0.0.1:8000/"
-& $py verify_earth.py
+& $py tests/browser/verify_earth.py
 Remove-Item Env:RR_TEST_URL
 ```
 
@@ -169,9 +169,9 @@ After an offline reload the saved map opened in both views. The sampled globe vi
 
 ## Architecture
 
-- package.json, pnpm-lock.yaml and build-earth.mjs pin and stage the browser runtime, all workers, assets, third-party files, widgets, CSS and data blocks. build_windows.py checks outputs and packages the executable.
-- earth_install.py, world_extract.py and fetch_detail.py provide resumable transfers, locally generated geographic imagery levels, range extraction, storage checks and an installed manifest. server/earth.py exposes registered files with byte-range support. server/api.py registers the endpoints and adjusts the browser policy for the local Cesium bundle and optional streaming hosts. Cesium requires dynamic code generation and blob workers in this build. Review this policy and token restrictions before hosting.
+- package.json, pnpm-lock.yaml and tools/build/build-earth.mjs pin and stage the browser runtime, all workers, assets, third-party files, widgets, CSS and data blocks. tools/build/build_windows.py checks outputs and packages the executable.
+- tools/maps/earth_install.py, tools/maps/world_extract.py and tools/maps/fetch_detail.py provide resumable transfers, locally generated geographic imagery levels, range extraction, storage checks and an installed manifest. server/earth.py exposes registered files with byte-range support. server/api.py registers the endpoints and adjusts the browser policy for the local Cesium bundle and optional streaming hosts. Cesium requires dynamic code generation and blob workers in this build. Review this policy and token restrictions before hosting.
 - server/static/earth.js and earth.css implement the viewer, controls, provider selection, local search, diagnostics, and teardown. earth-data.js decodes imagery, vector geometry and terrain separately. dome.js batches buildings and prioritizes nearby detail. The default priority distances are 200, 500, 2,000, 5,000 and 20,000 metres. They scale with altitude, field of view, speed, quality and memory. Retained objects have an 18 percent distance margin. The globe remains continuous outside detailed coverage.
 - app.js, packs.js, atlas.js, index.html, style.css, ui.js, signal.js, manifest.webmanifest and sw.js connect the original map, GPS and SOS workflows, support mounted paths, cache bundled files and handle offline ranges. The server uses the existing FastAPI and SQLite stack.
-- earth_cover.py imports satellite blocks. landscape.js builds ground textures and vegetation masks. surfaces.js creates a batched mesh in a local east, north and up frame for each mapped site. The GPU shades windows, roofs, trees and equipment. The scene uses one primitive per tile.
-- The [test suite](tests/) covers transfers, caching, roof geometry and vegetation. The browser checks above exercise the emergency workflow, location tracking, layers, flight and local packages.
+- tools/maps/earth_cover.py imports satellite blocks. landscape.js builds ground textures and vegetation masks. surfaces.js creates a batched mesh in a local east, north and up frame for each mapped site. The GPU shades windows, roofs, trees and equipment. The scene uses one primitive per tile.
+- The [test suite](../tests/) covers transfers, caching, roof geometry and vegetation. The browser checks above exercise the emergency workflow, location tracking, layers, flight and local packages.

@@ -3,12 +3,16 @@
 import json
 import os
 import struct
+import sys
 import tempfile
 import zipfile
 from pathlib import Path
 from playwright.sync_api import sync_playwright
-from earth_install import install, sha
-from verify_earth import deployment
+
+if not __package__:
+    sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+from tools.maps.earth_install import install, sha
+from tests.browser.verify_earth import deployment
 
 
 def triangle():

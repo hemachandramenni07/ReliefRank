@@ -4,6 +4,7 @@ Set RR_TEST_URL to an already running loopback build, otherwise mount at /pilot/
 
 import json
 import os
+import sys
 import tempfile
 import threading
 import time
@@ -13,6 +14,9 @@ from contextlib import contextmanager
 from playwright.sync_api import sync_playwright
 import uvicorn
 from fastapi import FastAPI
+
+if not __package__:
+    sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
 import config
 
 

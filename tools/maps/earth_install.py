@@ -7,11 +7,15 @@ import json
 import os
 import re
 import shutil
+import sys
 import time
 import zipfile
 from pathlib import Path
 from urllib.parse import urlsplit
 import requests
+
+if not __package__:
+    sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
 import config
 
 BASE = Path(os.getenv("RR_EARTH_DATA") or config.DATA_DIR / "earth").resolve()
@@ -241,7 +245,7 @@ def install(meta, base=BASE):
 if __name__ == "__main__":
     opt = os.getenv("RR_INSTALL") or "marble"
     if opt == "overview":
-        from world_extract import overview
+        from tools.maps.world_extract import overview
 
         overview(BASE, PLANET)
     elif opt in ("marble", "world"):

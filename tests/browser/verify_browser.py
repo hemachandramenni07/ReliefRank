@@ -8,6 +8,8 @@ from pathlib import Path
 import uvicorn
 from playwright.sync_api import sync_playwright
 
+if not __package__:
+    sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
 import config
 
 

@@ -1,6 +1,6 @@
 # Data and software credits
 
-- © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), Open Database License 1.0. Regional vector extracts via [OpenFreeMap](https://openfreemap.org/) and [OpenMapTiles](https://openmaptiles.org/). The vector portions of the bundled .rr files remain available under ODbL. A pack is gzip-compressed, with one JSON metadata line followed by the original tile bytes in tiles order. Each tuple is zoom, column, row and byte count. For city packs, zoom 10 contains Terrarium elevation PNGs and the other levels contain vector PBF data. The regional india.rr contains vector tiles at zooms 5 through 10. See server/static/packs.js and make_region.py.
+- © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), Open Database License 1.0. Regional vector extracts via [OpenFreeMap](https://openfreemap.org/) and [OpenMapTiles](https://openmaptiles.org/). The vector portions of the bundled .rr files remain available under ODbL. A pack is gzip-compressed, with one JSON metadata line followed by the original tile bytes in tiles order. Each tuple is zoom, column, row and byte count. For city packs, zoom 10 contains Terrarium elevation PNGs and the other levels contain vector PBF data. The regional india.rr contains vector tiles at zooms 5 through 10. See server/static/packs.js and tools/maps/make_region.py.
 - The compressed world.rr overview uses simplified [Natural Earth](https://www.naturalearthdata.com/about/terms-of-use/) public domain geography.
 - [AWS Terrain Tiles](https://registry.opendata.aws/terrain-tiles/) by Mapzen, downloaded on 28 December 2026. [Regional attribution and licenses](https://github.com/tilezen/joerd/blob/master/docs/attribution.md). Global GMTED2010 and SRTM terrain data courtesy of the U.S. Geological Survey. ETOPO1 from the U.S. National Oceanic and Atmospheric Administration. For additional areas see [terrain credits](TERRAIN.md).
 - NASA Blue Marble Earth imagery via [three-globe](https://github.com/vasturiano/three-globe/tree/master/example/img). The globe displays this saved image for geographic context.
@@ -11,18 +11,18 @@
 
 ## Bundled software licenses
 
-ReliefRank's [Apache 2.0 license](LICENSE) applies to the project code. The following links point to the notices for bundled components. The build copies the CesiumJS component notices to `server/static/cesium/LICENSE.md`.
+ReliefRank's [Apache 2.0 license](../LICENSE) applies to the project code. The following links point to the notices for bundled components. The build copies the CesiumJS component notices to `server/static/cesium/LICENSE.md`.
 
 | Component | License text |
 | --- | --- |
-| Leaflet 1.9.4 | [BSD 2-Clause](server/static/vendor/leaflet.LICENSE) |
-| MapLibre GL JS | [BSD 3-Clause](server/static/vendor/maplibre.LICENSE) |
+| Leaflet 1.9.4 | [BSD 2-Clause](../server/static/vendor/leaflet.LICENSE) |
+| MapLibre GL JS | [BSD 3-Clause](../server/static/vendor/maplibre.LICENSE) |
 | CesiumJS | [Apache 2.0 and component notices](https://github.com/CesiumGS/cesium/blob/1.148.1/LICENSE.md) |
-| PMTiles and fflate | [BSD 3-Clause](server/static/vendor/pmtiles.LICENSE) · [MIT](server/static/vendor/fflate.LICENSE) |
-| Mapbox vector tiles and geometry | [Vector tile](server/static/vendor/vt.LICENSE) · [Point geometry](server/static/vendor/point.LICENSE) · [Earcut](server/static/vendor/earcut.LICENSE) |
-| Binary decoding | [pbf](server/static/vendor/pbf.LICENSE) · [ieee754](server/static/vendor/ieee.LICENSE) |
-| QR generation and scanning | [qrcode-generator · MIT](server/static/vendor/qr.LICENSE) · [jsQR · Apache 2.0](server/static/vendor/scan.LICENSE) |
-| Icons and fonts | [Lucide](server/static/vendor/icons.LICENSE) · [Manrope](server/static/vendor/font.LICENSE) · [Noto Sans](server/static/vendor/noto.LICENSE) |
+| PMTiles and fflate | [BSD 3-Clause](../server/static/vendor/pmtiles.LICENSE) · [MIT](../server/static/vendor/fflate.LICENSE) |
+| Mapbox vector tiles and geometry | [Vector tile](../server/static/vendor/vt.LICENSE) · [Point geometry](../server/static/vendor/point.LICENSE) · [Earcut](../server/static/vendor/earcut.LICENSE) |
+| Binary decoding | [pbf](../server/static/vendor/pbf.LICENSE) · [ieee754](../server/static/vendor/ieee.LICENSE) |
+| QR generation and scanning | [qrcode-generator · MIT](../server/static/vendor/qr.LICENSE) · [jsQR · Apache 2.0](../server/static/vendor/scan.LICENSE) |
+| Icons and fonts | [Lucide](../server/static/vendor/icons.LICENSE) · [Manrope](../server/static/vendor/font.LICENSE) · [Noto Sans](../server/static/vendor/noto.LICENSE) |
 
 ## Earth integration
 

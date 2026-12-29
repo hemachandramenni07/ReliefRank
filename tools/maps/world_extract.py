@@ -7,7 +7,7 @@ import requests
 from pmtiles.reader import Reader
 from pmtiles.writer import Writer
 from pmtiles.tile import tileid_to_zxy
-from earth_install import install, sha, space
+from .earth_install import install, sha, space
 
 
 def overview(base, planet):

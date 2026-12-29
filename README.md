@@ -1,4 +1,4 @@
-<h1 align="center"><img src="docs/reliefrank.svg" width="100%" alt="ReliefRank — Offline maps, SOS relay and responder desk"></h1>
+<h1 align="center"><img src="docs/images/reliefrank.svg" width="100%" alt="ReliefRank — Offline maps, SOS relay and responder desk"></h1>
 
 <p align="center"><strong>Prepare a flood rescue request offline. Track who received it. Help volunteers spot urgent cases.</strong></p>
 
@@ -9,13 +9,14 @@
   <a href="#sos-receipts">SOS&nbsp;receipts</a> &nbsp;·&nbsp;
   <a href="#responder-desk">Responder&nbsp;desk</a> &nbsp;·&nbsp;
   <a href="#development">Developers</a> &nbsp;·&nbsp;
+  <a href="#team-and-history">Team</a> &nbsp;·&nbsp;
   <a href="#licenses">Licenses</a>
 </p>
 
 > [!WARNING]
 > **Field-testing build.** In an emergency, contact your local emergency service directly. No agency monitors your ReliefRank inbox by default. A receipt confirms that a system accepted the request. Dispatch requires separate confirmation.
 
-[![Kochi preview showing nearby hospitals, police and fire services connected to a preview point by dashed lines](docs/kochi.jpg)](#try-the-map)
+[![Kochi preview showing nearby hospitals, police and fire services connected to a preview point by dashed lines](docs/images/kochi.jpg)](#try-the-map)
 
 *Kochi, Kerala · Built-in preview · Dashed lines show direct distances. Road access and facility availability need separate confirmation.*
 
@@ -82,9 +83,9 @@ Open [ReliefRank on this computer](http://127.0.0.1:8000/) after startup. Choose
 <details>
 <summary><strong>Explore 3D Earth</strong> · Open the offline New York preview and camera controls</summary>
 
-![Offline view of Midtown Manhattan with illustrative buildings in ReliefRank](docs/globe.jpg)
+![Offline view of Midtown Manhattan with illustrative buildings in ReliefRank](docs/images/globe.jpg)
 
-The screenshot uses the [extended map build](EARTH.md#build-from-a-checkout). A fresh core build includes a global overview. Street detail, terrain and building coverage vary by area. Satellite imagery is historical. Roofs, windows, tree positions and some heights are estimates. Mapped water does not show current flood extent.
+The screenshot uses the [extended map build](docs/EARTH.md#build-from-a-checkout). A fresh core build includes a global overview. Street detail, terrain and building coverage vary by area. Satellite imagery is historical. Roofs, windows, tree positions and some heights are estimates. Mapped water does not show current flood extent.
 
 | Control | Action |
 | --- | --- |
@@ -119,16 +120,16 @@ Automatic saving starts enabled. After permission is granted, the app can check 
 
 The newest three automatic areas share a 75 MB budget measured before vector compression. The initial cache, temporary files and manual imports take additional space. A save date records the download time. The underlying imagery can be much older.
 
-Turning saving off stops future downloads. **Clear & turn off** removes automatic areas and partial saves after confirmation. Imported maps, pins and SOS records are separate. Clearing browser data or storage eviction can remove maps and queued requests. [How nearby storage works](EARTH.md#automatic-nearby-areas)
+Turning saving off stops future downloads. **Clear & turn off** removes automatic areas and partial saves after confirmation. Imported maps, pins and SOS records are separate. Clearing browser data or storage eviction can remove maps and queued requests. [How nearby storage works](docs/EARTH.md#automatic-nearby-areas)
 
 </details>
 
 <details>
 <summary><strong>Bring your own map</strong> · Build and import a local .rr area</summary>
 
-Set `CENTER` in [make_region.py](make_region.py) to the target latitude and longitude. Supply licensed OpenMapTiles-compatible tiles under `tiles/streets/{z}/{x}/{y}.pbf` at zooms 11, 12 and 14, including at least one zoom 12 tile. Add Terrarium PNGs under `tiles/elevation/10/{x}/{y}.png`. Missing terrain appears flat and missing streets remain blank.
+Set `CENTER` in [make_region.py](tools/maps/make_region.py) to the target latitude and longitude. Supply licensed OpenMapTiles-compatible tiles under `tiles/streets/{z}/{x}/{y}.pbf` at zooms 11, 12 and 14, including at least one zoom 12 tile. Add Terrarium PNGs under `tiles/elevation/10/{x}/{y}.png`. Missing terrain appears flat and missing streets remain blank.
 
-Run `python make_region.py` with the project environment active. Import the resulting `region.rr` from the area selector. The new import replaces the previous custom area. Use trusted files and retain the provider credits.
+Run `python tools/maps/make_region.py` with the project environment active. Import the resulting `region.rr` from the area selector. The new import replaces the previous custom area. Use trusted files and retain the provider credits.
 
 </details>
 
@@ -187,6 +188,24 @@ The browser and SQLite database store sensitive details in plain storage. Use tr
 
 `Python 3.12` · `FastAPI` · `SQLite` · `MapLibre GL JS` · `CesiumJS` · `PWA`
 
+<details>
+<summary><strong>Where to find things</strong> · Repository guide</summary>
+
+Start with [run.py](run.py) and [config.py](config.py). Run commands from the repository root.
+
+| If you want to… | Open |
+| --- | --- |
+| Change the SOS form, emergency map or globe | [server/static](server/static/) |
+| Work on the API, offline downloads or partner relay | [server](server/) |
+| Inspect extraction, scoring or duplicate handling | [reliefrank](reliefrank/) |
+| Add a language or improve the examples | [packs](packs/) · [Contribution guide](docs/CONTRIBUTING.md) |
+| Evaluate synthetic examples | [data](data/) · [eval](eval/) |
+| Build map data or package the app | [Map tools](tools/maps/) · [Build tools](tools/build/) · [Earth guide](docs/EARTH.md) |
+| Run unit tests or browser checks | [tests](tests/) · [tests/browser](tests/browser/) |
+| Find guides, screenshots and attributions | [docs](docs/) |
+
+</details>
+
 | Path through the app | How it works |
 | --- | --- |
 | [Direct SOS](server/static/signal.js) → [intake](server/relay.py) | A device-generated ID lets the server recognize retries. Structured requests bypass the language model. |
@@ -201,8 +220,8 @@ Copy [.env.example](.env.example) to `.env` next to `run.py` or the executable. 
 
 - **Server** — `RR_PORT` changes the port. `RR_BROWSER=0` suppresses automatic browser launch. Without `RR_DESK_KEY`, the server generates a private key each time it starts.
 - **Extraction** — Install Ollama separately and run `ollama pull gemma4:e4b` if desired. Select an installed model with `RR_MODEL`. The optional Gemini development backend sends text off the device if explicitly selected in [config.py](config.py). The original validator and area aliases focus on Indian phone numbers and Kerala locations.
-- **Maps** — The [Earth guide](EARTH.md#optional-streaming) explains optional hosted layers. Only use restricted, browser-safe values with `RR_PUBLIC_MAP_KEYS=1`. The optional TomTom server adapter is separate from the **Traffic** panel, which checks desk reports every 10 seconds while connected.
-- **Releases** — When changing bundled assets, update the cache version in [sw.js](server/static/sw.js). [Build the Windows package and extended maps](EARTH.md#build-from-a-checkout).
+- **Maps** — The [Earth guide](docs/EARTH.md#optional-streaming) explains optional hosted layers. Only use restricted, browser-safe values with `RR_PUBLIC_MAP_KEYS=1`. The optional TomTom server adapter is separate from the **Traffic** panel, which checks desk reports every 10 seconds while connected.
+- **Releases** — When changing bundled assets, update the cache version in [sw.js](server/static/sw.js). [Build the Windows package and extended maps](docs/EARTH.md#build-from-a-checkout).
 
 </details>
 
@@ -219,25 +238,38 @@ The [evaluation](eval/evaluate.py) uses synthetic development data and writes `e
 
 ```sh
 python -m pip install playwright
-python verify_browser.py
+python tests/browser/verify_browser.py
 ```
 
-The browser test uses temporary storage and simulated GPS to exercise a queued request, QR handoff, reconnect and desk updates. See [globe and package checks](EARTH.md#verification) and the [live nearby download test](EARTH.md#automatic-nearby-areas).
+The browser test uses temporary storage and simulated GPS to exercise a queued request, QR handoff, reconnect and desk updates. See [globe and package checks](docs/EARTH.md#verification) and the [live nearby download test](docs/EARTH.md#automatic-nearby-areas).
 
 </details>
 
 ## Team and history
 
-**Repohunterz** built the initial flood-triage pipeline and browser interface at Hacktoberfest Hack Day, Coimbatore, on 8 October 2026.
+### Hemachandra Menni · Product vision and lead development
+
+**[Hemachandra Menni](https://www.linkedin.com/in/hemachandra-menni-398416379/)** led the redesign and carried out most of the development of ReliefRank. Drawing on his experience with the original flood-triage tool, he shaped the app around the person asking for help. His vision was for someone with an unreliable connection to find nearby services, prepare a request and see whether it reached a responder.
+
+Hemachandra used **prompt engineering** in two parts of the project.
+
+- **Reading rescue messages.** He wrote [worked examples](packs/en/examples.json) and a [structured prompt](reliefrank/extract.py) for Gemma 4. His [validation checks](reliefrank/validate.py) flag details that volunteers need to confirm.
+- **Redesigning the app.** He translated his ideas into prompts, reviewed working builds and refined the experience on desktop and mobile. For example, his requirement to keep nearby maps available without downloading the whole planet led to [automatic area saving and a shared 3D map cache](docs/EARTH.md#automatic-nearby-areas).
+
+Hemachandra credits **ChatGPT Astra 6.3** and **Codex** for assistance with the redesign, implementation and testing. He directed the [post-Hack Day release](https://github.com/hemachandramenni07/ReliefRank/commit/8afff63a12245d5596d43f36c1d21757f0405004), including the offline SOS queue, interactive globe, responder desk, partner and traffic integrations, and Windows packaging.
+
+**[Connect with Hemachandra on LinkedIn ↗](https://www.linkedin.com/in/hemachandra-menni-398416379/)**
+
+### Hack Day · Team Repohunterz
+
+The team built the initial flood-triage pipeline and browser interface at Hacktoberfest Hack Day in Coimbatore on 8 October 2026.
 
 | Team member | Hack Day contribution |
 | --- | --- |
-| Hemachandra | Gemma extraction, prompt examples, backend adapters and validation |
+| Hemachandra Menni | Gemma extraction, prompt engineering, backend adapters and validation |
 | Ramakrishnayya | Case schema, scoring, duplicate handling, storage and pipeline |
 | Shivaji | Server and original browser interface |
 | Radhakrishnan · Team lead | Synthetic data, area lookup, call scripts, evaluation and documentation |
-
-**After Hack Day**, the project added the installable SOS interface, 3D maps, automatic area saving, responder workflow, partner and traffic adapters, local fallback, additional tests and Windows packaging with Codex assistance.
 
 **What we learned** — Unreliable connections make a saved request easy to mistake for a delivered one. Separate receipts make the difference visible. Detailed global maps also exceed typical device storage, so the app pairs a broad overview with a small set of local areas.
 
@@ -246,9 +278,9 @@ The browser test uses temporary storage and simulated GPS to exercise a queued r
 | Component | License and credits |
 | --- | --- |
 | ReliefRank source code | [Apache License 2.0](LICENSE) |
-| Bundled libraries, icons and fonts | [Individual software licenses](SOURCES.md#bundled-software-licenses) |
+| Bundled libraries, icons and fonts | [Individual software licenses](docs/SOURCES.md#bundled-software-licenses) |
 | OpenStreetMap vector data | [© OpenStreetMap contributors · ODbL 1.0](https://www.openstreetmap.org/copyright) |
-| Satellite imagery and terrain | [ESA WorldCover · CC BY 4.0, NASA and other imagery credits](SOURCES.md#earth-integration) · [Terrain notices](TERRAIN.md) |
-| Emergency directory | [Source acknowledgements and reuse terms](SOURCES.md) |
+| Satellite imagery and terrain | [ESA WorldCover · CC BY 4.0, NASA and other imagery credits](docs/SOURCES.md#earth-integration) · [Terrain notices](docs/TERRAIN.md) |
+| Emergency directory | [Source acknowledgements and reuse terms](docs/SOURCES.md) |
 
-[Contribute a language pack](CONTRIBUTING.md) · [Explore the Earth architecture](EARTH.md#architecture) · [Back to quick start ↑](#quick-start)
+[Contribute a language pack](docs/CONTRIBUTING.md) · [Explore the Earth architecture](docs/EARTH.md#architecture) · [Back to quick start ↑](#quick-start)

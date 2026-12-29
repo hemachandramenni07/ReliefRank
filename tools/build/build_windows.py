@@ -8,7 +8,7 @@ from pathlib import Path
 def main():
     import PyInstaller.__main__
 
-    root = Path(__file__).resolve().parent
+    root = Path(__file__).resolve().parents[2]
     static = root / "server/static"
     manifest = json.loads((static / "earth-files.json").read_text("utf8"))
     for path, expected in manifest.items():
@@ -50,8 +50,9 @@ def main():
         "playwright",
     ]:
         args.extend(["--exclude-module", exclude])
-    if (root / "earth.ico").exists():
-        args.extend(["--icon", str(root / "earth.ico")])
+    icon = Path(__file__).with_name("earth.ico")
+    if icon.exists():
+        args.extend(["--icon", str(icon)])
     PyInstaller.__main__.run(args + [str(root / "run.py")])
 
 

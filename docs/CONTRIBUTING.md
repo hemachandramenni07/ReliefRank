@@ -30,4 +30,4 @@ Thank you for helping. The most useful contribution is a **language pack**, whic
 - Keep the design rule: the model only **reads** messages; ranking stays in transparent code in `reliefrank/score.py`.
 - Never commit secrets. Put API keys in `.env`, which is not tracked; see `.env.example`.
 
-By contributing, you agree that your contribution is licensed under the Apache License 2.0.
+By contributing, you agree that your contribution is licensed under the [Apache License 2.0](../LICENSE).

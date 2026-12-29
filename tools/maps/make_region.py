@@ -10,7 +10,7 @@ import math
 import struct
 import zlib
 
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parents[2]
 CENTER = (9.971, 76.287)
 SOURCE = ROOT / "tiles"
 OUTPUT = ROOT / "region.rr"

@@ -2,8 +2,12 @@
 
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
+import sys
 import hashlib, math, time, json, os, shutil
 import requests
+
+if not __package__:
+    sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
 import config
 
 ROOT = Path(os.getenv("RR_EARTH_DATA") or config.DATA_DIR / "earth") / "detail"
@@ -116,7 +120,7 @@ def main():
         created=time.strftime("%Y-%m-%d"),
         coverage=POINTS,
         resolution="XYZ, 256px Terrarium z0–3,7,10. OpenMapTiles PBF z7,9,11,12,14",
-        license="© OpenStreetMap contributors ODbL via OpenFreeMap, OpenMapTiles. Mapzen terrain via AWS, see TERRAIN.md",
+        license="© OpenStreetMap contributors ODbL via OpenFreeMap, OpenMapTiles. Mapzen terrain via AWS, see docs/TERRAIN.md",
     )
     (ROOT / "index.json").write_text(json.dumps(index), encoding="utf8")
 
