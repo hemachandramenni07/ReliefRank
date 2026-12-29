@@ -8,7 +8,8 @@
   <a href="#offline-guide">Go&nbsp;offline</a> &nbsp;·&nbsp;
   <a href="#sos-receipts">SOS&nbsp;receipts</a> &nbsp;·&nbsp;
   <a href="#responder-desk">Responder&nbsp;desk</a> &nbsp;·&nbsp;
-  <a href="#development">Developers</a>
+  <a href="#development">Developers</a> &nbsp;·&nbsp;
+  <a href="#licenses">Licenses</a>
 </p>
 
 > [!WARNING]
@@ -240,6 +241,14 @@ The browser test uses temporary storage and simulated GPS to exercise a queued r
 
 **What we learned** — Unreliable connections make a saved request easy to mistake for a delivered one. Separate receipts make the difference visible. Detailed global maps also exceed typical device storage, so the app pairs a broad overview with a small set of local areas.
 
-Project code uses the [Apache 2.0 license](LICENSE). [Sources and credits](SOURCES.md) cover OpenStreetMap contributors, OpenFreeMap, NASA, ESA WorldCover, terrain providers, libraries, models and directory sources. Map data retains its own licenses.
+## Licenses
+
+| Component | License and credits |
+| --- | --- |
+| ReliefRank source code | [Apache License 2.0](LICENSE) |
+| Bundled libraries, icons and fonts | [Individual software licenses](SOURCES.md#bundled-software-licenses) |
+| OpenStreetMap vector data | [© OpenStreetMap contributors · ODbL 1.0](https://www.openstreetmap.org/copyright) |
+| Satellite imagery and terrain | [ESA WorldCover · CC BY 4.0, NASA and other imagery credits](SOURCES.md#earth-integration) · [Terrain notices](TERRAIN.md) |
+| Emergency directory | [Source acknowledgements and reuse terms](SOURCES.md) |
 
 [Contribute a language pack](CONTRIBUTING.md) · [Explore the Earth architecture](EARTH.md#architecture) · [Back to quick start ↑](#quick-start)

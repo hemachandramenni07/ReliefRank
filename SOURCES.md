@@ -9,6 +9,21 @@
 - Local frontend libraries under server/static/vendor include [MapLibre GL JS](https://github.com/maplibre/maplibre-gl-js) 5.15.0 (BSD 3-Clause), Noto Sans glyph ranges via OpenFreeMap (SIL OFL), Lucide 0.468 (ISC/MIT), Manrope (SIL OFL), jsQR 1.4 (Apache 2.0), qrcode-generator 1.4.4 by Kazuhiko Arase (MIT), Mapbox vector-tile 2.0.4, pbf 4.0.1 (BSD), point-geometry (ISC) and ieee754 (BSD). See accompanying license files and source headers. The basic flat map uses Leaflet 1.9.4 (BSD 2-Clause).
 - Python (PSF), FastAPI and Pydantic (MIT), Uvicorn and HTTPX (BSD), Requests (Apache 2.0), SQLite (public domain). Windows bundle built using PyInstaller with its bootloader exception. The optional external Ollama runtime and Google Gemma model weights are installed separately under their respective licenses. The model is used only to extract fields from free text.
 
+## Bundled software licenses
+
+ReliefRank's [Apache 2.0 license](LICENSE) applies to the project code. The following links point to the notices for bundled components. The build copies the CesiumJS component notices to `server/static/cesium/LICENSE.md`.
+
+| Component | License text |
+| --- | --- |
+| Leaflet 1.9.4 | [BSD 2-Clause](server/static/vendor/leaflet.LICENSE) |
+| MapLibre GL JS | [BSD 3-Clause](server/static/vendor/maplibre.LICENSE) |
+| CesiumJS | [Apache 2.0 and component notices](https://github.com/CesiumGS/cesium/blob/1.148.1/LICENSE.md) |
+| PMTiles and fflate | [BSD 3-Clause](server/static/vendor/pmtiles.LICENSE) · [MIT](server/static/vendor/fflate.LICENSE) |
+| Mapbox vector tiles and geometry | [Vector tile](server/static/vendor/vt.LICENSE) · [Point geometry](server/static/vendor/point.LICENSE) · [Earcut](server/static/vendor/earcut.LICENSE) |
+| Binary decoding | [pbf](server/static/vendor/pbf.LICENSE) · [ieee754](server/static/vendor/ieee.LICENSE) |
+| QR generation and scanning | [qrcode-generator · MIT](server/static/vendor/qr.LICENSE) · [jsQR · Apache 2.0](server/static/vendor/scan.LICENSE) |
+| Icons and fonts | [Lucide](server/static/vendor/icons.LICENSE) · [Manrope](server/static/vendor/font.LICENSE) · [Noto Sans](server/static/vendor/noto.LICENSE) |
+
 ## Earth integration
 
 - Automatically saved area data comes from [OpenFreeMap](https://openfreemap.org/tos/) under its offline download conditions, OpenMapTiles and [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) under ODbL, [AWS Terrain Tiles](https://registry.opendata.aws/terrain-tiles/) and the ESA composites credited below. Each device obtains only the tiles and satellite blocks needed for a nearby area. The supplied app contains no private GPS saves.
