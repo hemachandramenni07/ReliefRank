@@ -29,11 +29,11 @@ Run on the same machine at http://127.0.0.1:8000/ or place the server behind tru
 
 This project uses pnpm and Python. The tested versions are Node 24.24, pnpm 12.15, CesiumJS 1.148.1 and Python 3.12.3. The official reference checkout is tag 1.148.1, commit 04544f78de646f72e4c1420523e7d79d7a8888fa, outside the project. It is unnecessary at runtime.
 
-Set the environment variable below in the build shell. The stored raw downloads on this computer are in D:\ReliefRank-Earth\data. Choose another writable path on other computers. The raw packages and generated asset directories are excluded from Git. The Node build reads its data directory from the process environment.
+Set the data directory in the build shell. Choose a writable folder with space for the downloads. Git excludes the raw packages and generated assets. The Node build reads its data directory from the process environment.
 
 ```powershell
 $py = ".\.venv\Scripts\python.exe"
-$env:RR_EARTH_DATA = "D:\ReliefRank-Earth\data"
+$env:RR_EARTH_DATA = Join-Path $PWD "data\earth"
 & $py -m pip install -r earth-requirements.txt
 pnpm install --frozen-lockfile --ignore-scripts
 $env:RR_INSTALL = "marble"
@@ -89,7 +89,7 @@ To add a region during a source build, use the following command with an area na
 pnpm build
 ```
 
-The full [Protomaps planet snapshot](https://build.protomaps.com/20261228.pmtiles) is 140,628,144,500 bytes. The available drives could not fit it. The included overview preserves global coverage through zoom 5. Using an external drive with enough space, the command for installing the full vector archive is below. The dated URL can expire. Confirm provider availability and version before starting. The archive streams directly to disk without ZIP extraction.
+The full [Protomaps planet snapshot](https://build.protomaps.com/20261228.pmtiles) is 140,628,144,500 bytes. The optional overview provides global coverage through zoom 5. To install the full vector archive, choose a drive with enough space. The dated URL can expire. Confirm provider availability and version before starting. The archive streams directly to disk without ZIP extraction.
 
 ```powershell
 $env:RR_EARTH_DATA = "E:\ReliefRank-data"
@@ -140,7 +140,7 @@ After installing earth-requirements.txt, use Google Chrome and the following com
 
 ```powershell
 & $py -m unittest discover
-node --test tests/earth.test.mjs
+node --test tests/earth.test.mjs tests/nearby.test.mjs tests/surfaces.test.mjs
 & $py verify_browser.py
 & $py verify_earth.py
 & $py verify_packages.py
@@ -154,13 +154,24 @@ $env:RR_TEST_URL = "http://127.0.0.1:8000/"
 Remove-Item Env:RR_TEST_URL
 ```
 
-See [verification results](VERIFICATION.md) for measured results and scope. Browser screenshots and metrics go to work/earth-review or work/production. The package test uses temporary synthetic data.
+Browser screenshots and metrics go to `work/earth-review` or `work/production`. The package test uses temporary synthetic data.
 
-## Changed files and architecture
+<details>
+<summary>What the automatic nearby maps release verified</summary>
+
+The packaged Windows server returned byte-identical copies of all 462 static files in that build. Tests covered the emergency workflow, offline globe reload, location tracking, layer changes and repeated opening and closing of the globe.
+
+In an isolated Chrome profile with a simulated Bengaluru position, the download stopped after two responses. After reconnecting, it finished all 25 items in 25 successful responses total. Vector compression reduced stored tile payloads from 7,676,221 to 5,741,164 bytes. These measurements exclude temporary storage, database overhead and the initial application cache.
+
+After an offline reload the saved map opened in both views. The sampled globe view showed 787 building models and 1,145 estimated trees with zero renderer resource errors. Counts depend on coverage and camera position. Clearing nearby maps at a simulated 390 × 844 viewport preserved the three included street maps. This exercise used simulated positioning and a desktop browser. Physical phone behaviour and live emergency dispatch remain unverified.
+
+</details>
+
+## Architecture
 
 - package.json, pnpm-lock.yaml and build-earth.mjs pin and stage the browser runtime, all workers, assets, third-party files, widgets, CSS and data blocks. build_windows.py checks outputs and packages the executable.
 - earth_install.py, world_extract.py and fetch_detail.py provide resumable transfers, locally generated geographic imagery levels, range extraction, storage checks and an installed manifest. server/earth.py exposes registered files with byte-range support. server/api.py registers the endpoints and adjusts the browser policy for the local Cesium bundle and optional streaming hosts. Cesium requires dynamic code generation and blob workers in this build. Review this policy and token restrictions before hosting.
 - server/static/earth.js and earth.css implement the viewer, controls, provider selection, local search, diagnostics, and teardown. earth-data.js decodes imagery, vector geometry and terrain separately. dome.js batches buildings and prioritizes nearby detail. The default priority distances are 200, 500, 2,000, 5,000 and 20,000 metres. They scale with altitude, field of view, speed, quality and memory. Retained objects have an 18 percent distance margin. The globe remains continuous outside detailed coverage.
 - app.js, packs.js, atlas.js, index.html, style.css, ui.js, signal.js, manifest.webmanifest and sw.js connect the original map, GPS and SOS workflows, support mounted paths, cache bundled files and handle offline ranges. The server uses the existing FastAPI and SQLite stack.
 - earth_cover.py imports satellite blocks. landscape.js builds ground textures and vegetation masks. surfaces.js creates a batched mesh in a local east, north and up frame for each mapped site. The GPU shades windows, roofs, trees and equipment. The scene uses one primitive per tile.
-- tests/test_earth.py, tests/earth.test.mjs, tests/surfaces.test.mjs, verify_earth.py and verify_packages.py cover transfers, tracking, layers, roof geometry, vegetation, flight and resource behavior. Run both JavaScript test files with `node --test tests/earth.test.mjs tests/surfaces.test.mjs`. The original emergency browser test remains separate.
+- The [test suite](tests/) covers transfers, caching, roof geometry and vegetation. The browser checks above exercise the emergency workflow, location tracking, layers, flight and local packages.

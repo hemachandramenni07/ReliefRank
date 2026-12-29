@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 196" width="1040" height="196" role="img" aria-labelledby="title desc">
+  <title id="title">ReliefRank</title>
+  <desc id="desc">A location marker connects to medical, police and fire services across a globe. Offline maps, SOS relay and a responder desk.</desc>
+  <defs>
+    <linearGradient id="sky" x2="1" y2=".35">
+      <stop stop-color="#091423"/><stop offset="1" stop-color="#113349"/>
+    </linearGradient>
+    <radialGradient id="ocean" cx=".4" cy=".3" r=".75">
+      <stop stop-color="#155563"/><stop offset="1" stop-color="#092133"/>
+    </radialGradient>
+    <clipPath id="frame"><rect width="1040" height="196" rx="18"/></clipPath>
+    <clipPath id="globe"><circle cx="851" cy="158" r="191"/></clipPath>
+    <pattern id="stars" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1" fill="#92b8da" opacity=".22"/>
+    </pattern>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1040" height="196" fill="url(#sky)"/>
+    <rect x="490" width="550" height="196" fill="url(#stars)"/>
+    <g fill="none" stroke="#64ddcd">
+      <circle cx="851" cy="158" r="206" opacity=".25"/>
+      <circle cx="851" cy="158" r="222" opacity=".12"/>
+      <circle cx="851" cy="158" r="191" fill="url(#ocean)"/>
+    </g>
+    <g clip-path="url(#globe)" fill="none" stroke="#78daca" stroke-opacity=".28" transform="rotate(-15 851 158)">
+      <ellipse cx="851" cy="158" rx="69" ry="191"/>
+      <ellipse cx="851" cy="158" rx="139" ry="191"/>
+      <ellipse cx="851" cy="158" rx="179" ry="191"/>
+      <path d="M851 -35V355 M660 158Q851 222 1042 158 M669 93Q851 156 1033 93 M697 45Q851 94 1005 45 M736 5Q851 42 966 5"/>
+    </g>
+    <g fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M833 141Q788 21 714 78" stroke="#67f2d4" stroke-dasharray="5 6"/>
+      <path d="M833 141Q866 -5 953 55" stroke="#f7b073" stroke-dasharray="5 6"/>
+      <path d="M833 141Q955 77 985 151" stroke="#a6caff" stroke-dasharray="5 6"/>
+      <circle cx="833" cy="141" r="28" fill="#509aff" fill-opacity=".21" stroke="#81c9ff" stroke-opacity=".55"/>
+      <circle cx="833" cy="141" r="11" fill="#398eff" stroke="white"/>
+      <circle cx="714" cy="78" r="21" fill="#65efd2"/>
+      <path d="M710 67H718V74H725V82H718V89H710V82H703V74H710Z" stroke="#0a3540"/>
+      <circle cx="953" cy="55" r="21" fill="#ffb473"/>
+      <path d="M952 43C954 52 961 51 961 58A8 8 0 1 1 945 58Q945 55 948 52L950 55Q954 52 952 43Z" stroke="#412419"/>
+      <circle cx="985" cy="151" r="21" fill="#9bcaff"/>
+      <path d="M985 140L994 144V151Q994 158 985 162Q976 158 976 151V144Z" stroke="#112947"/>
+    </g>
+    <g font-family="Segoe UI, Arial, sans-serif">
+      <text x="48" y="91" fill="#f4f9ff" font-weight="700" font-size="69" letter-spacing="-3">Relief<tspan fill="#62e6ce">Rank</tspan></text>
+      <g font-size="17" font-weight="600" text-anchor="middle">
+        <rect x="50" y="119" width="145" height="36" rx="18" fill="#123b3e"/>
+        <text x="122" y="143" fill="#70f2d9">Offline maps</text>
+        <rect x="205" y="119" width="126" height="36" rx="18" fill="#422a39"/>
+        <text x="268" y="143" fill="#ffa6ae">SOS relay</text>
+        <rect x="341" y="119" width="178" height="36" rx="18" fill="#1a3351"/>
+        <text x="430" y="143" fill="#b4d6ff">Responder desk</text>
+      </g>
+    </g>
+  </g>
+</svg>

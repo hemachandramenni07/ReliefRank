@@ -1,5 +1,6 @@
-
 __pycache__/
+.ruff_cache/
+.pytest_cache/
 .env
 data/*.db*
 data/earth/
@@ -10,7 +11,6 @@ region.rr
 eval/results.md
 
 work/
-
 node_modules/
 server/static/cesium/
 server/static/pmtiles.js
